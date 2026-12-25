@@ -1,796 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>RBC Plumbing & Civil | Sydney Water Contractor | Thirlmere NSW</title>
-<meta name="description" content="RBC Plumbing & Civil, approved Sydney Water contractor in Thirlmere NSW. Water, sewer, stormwater and civil infrastructure across Greater Sydney."/>
-<link rel="icon" href="logo.jpg"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<html lang="en-AU"><head><meta charset="utf-8"><title>RBC Plumbing &amp; Civil | Water, sewer and civil works, Greater Sydney</title>
+<meta name="description" content="RBC Plumbing &amp; Civil builds water mains, sewer mains, stormwater and civil infrastructure across Greater Sydney. Listed constructor, major works. Based in Thirlmere NSW.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --black:  #0a0a0a;
-  --dark:   #111111;
-  --dark2:  #161616;
-  --dark3:  #1e1e1e;
-  --blue:   #2ab4e8;
-  --blue-d: #1890c0;
-  --white:  #f2f4f5;
-  --grey:   #7a8590;
-  --lgrey:  #b0bcc5;
-  --border: rgba(42,180,232,0.12);
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { background: var(--black); color: var(--white); font-family: 'Barlow', sans-serif; overflow-x: hidden; }
-
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s, transform 0.65s; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.section-label { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
-.section-label::before { content: ''; width: 24px; height: 2px; background: var(--blue); flex-shrink: 0; }
-.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(38px, 4.5vw, 64px); letter-spacing: 2px; line-height: 1.02; }
-.section-sub { font-size: 16px; font-weight: 300; line-height: 1.8; color: var(--lgrey); max-width: 580px; margin-top: 16px; }
-.btn-primary { display: inline-block; background: var(--blue); color: var(--black); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; padding: 16px 36px; text-decoration: none; border: none; cursor: pointer; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); position: relative; overflow: hidden; }
-.btn-primary::after { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,0.12); transform: translateX(-100%) skewX(-15deg); transition: transform 0.4s; }
-.btn-primary:hover::after { transform: translateX(200%) skewX(-15deg); }
-.btn-primary:hover { background: #3ec8ff; transform: translateY(-2px); box-shadow: 0 10px 32px rgba(42,180,232,0.35); }
-.btn-ghost { display: inline-block; border: 1.5px solid rgba(42,180,232,0.4); color: var(--blue); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 14px 32px; text-decoration: none; cursor: pointer; background: transparent; transition: all 0.2s; }
-.btn-ghost:hover { background: rgba(42,180,232,0.08); border-color: var(--blue); transform: translateY(-2px); }
-
-/* TOP BAR */
-.top-bar { background: var(--blue); padding: 9px 40px; display: flex; align-items: center; justify-content: space-between; font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: var(--black); flex-wrap: wrap; gap: 8px; }
-.top-bar a { color: var(--black); text-decoration: none; }
-.top-bar-left { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
-.top-bar-item { display: flex; align-items: center; gap: 7px; }
-.top-bar-item svg { width: 14px; height: 14px; stroke: var(--black); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
-
-/* NAV */
-nav { position: sticky; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; height: 72px; background: rgba(10,10,10,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.nav-logo-circle { width: 44px; height: 44px; border-radius: 50%; background: var(--black); border: 2px solid var(--blue); display: flex; align-items: center; justify-content: center; overflow: hidden; flex-shrink: 0; }
-.nav-logo-circle svg { width: 44px; height: 44px; display: block; }
-.nav-brand { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 2px; color: var(--white); line-height: 1.1; }
-.nav-brand span { color: var(--blue); }
-.nav-brand small { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 3px; color: var(--grey); }
-.nav-links { display: flex; gap: 0; list-style: none; }
-.nav-links > li { position: relative; }
-.nav-links > li > a { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--lgrey); text-decoration: none; padding: 0 16px; height: 72px; display: flex; align-items: center; gap: 5px; transition: color 0.2s, background 0.2s; border-bottom: 2px solid transparent; }
-.nav-links > li > a:hover, .nav-links > li:hover > a { color: var(--blue); border-bottom-color: var(--blue); background: rgba(42,180,232,0.04); }
-.chevron { width: 10px; height: 10px; stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s; }
-.nav-links > li:hover > a .chevron { transform: rotate(180deg); }
-.dropdown { position: absolute; top: 100%; left: 0; background: var(--dark2); border: 1px solid var(--border); border-top: 2px solid var(--blue); min-width: 240px; padding: 8px 0; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity 0.2s, transform 0.2s; z-index: 200; }
-.nav-links > li:hover .dropdown { opacity: 1; pointer-events: all; transform: translateY(0); }
-.dropdown a { display: block; padding: 10px 20px; font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 400; color: var(--lgrey); text-decoration: none; border-left: 2px solid transparent; transition: color 0.15s, border-color 0.15s, background 0.15s, padding 0.15s; }
-.dropdown a:hover { color: var(--blue); border-left-color: var(--blue); background: rgba(42,180,232,0.05); padding-left: 26px; }
-.nav-cta { background: var(--blue); color: var(--black) !important; padding: 11px 20px !important; height: auto !important; font-weight: 800 !important; border-bottom: none !important; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px)); transition: background 0.2s !important; }
-.nav-cta:hover { background: #3ec8ff !important; }
-.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-.hamburger span { display: block; width: 24px; height: 2px; background: var(--white); }
-
-/* HERO */
-#hero { position: relative; min-height: 92vh; display: flex; align-items: center; padding: 80px 80px 100px; overflow: hidden; }
-.hero-bg { position: absolute; inset: 0; background: #050708; }
-.hero-split { position: absolute; inset: 0; background: linear-gradient(118deg, #050708 0%, #050708 50%, #071520 50%, #0b1f30 100%); }
-.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(42,180,232,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(42,180,232,0.04) 1px, transparent 1px); background-size: 80px 80px; mask-image: linear-gradient(to right, transparent 0%, black 25%, black 75%, transparent 100%); }
-.hero-slice { position: absolute; top: 0; bottom: 0; left: 48%; width: 5px; background: var(--blue); transform: skewX(-8deg); box-shadow: 0 0 50px rgba(42,180,232,0.5), 0 0 100px rgba(42,180,232,0.15); }
-.hero-slice2 { position: absolute; top: 0; bottom: 0; left: 49.2%; width: 1.5px; background: rgba(42,180,232,0.25); transform: skewX(-8deg); }
-.hero-glow { position: absolute; top: -10%; right: -5%; width: 55%; height: 80%; background: radial-gradient(ellipse, rgba(42,180,232,0.08) 0%, transparent 65%); pointer-events: none; }
-.hero-content { position: relative; z-index: 2; max-width: 680px; }
-.hero-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(42,180,232,0.1); border: 1px solid rgba(42,180,232,0.35); padding: 8px 16px; margin-bottom: 32px; font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px)); animation: fadeUp 0.7s ease both; }
-.badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); animation: blink 1.6s infinite; flex-shrink: 0; }
-@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
-.hero-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(62px, 9vw, 136px); line-height: 0.88; letter-spacing: 3px; animation: fadeUp 0.7s 0.1s ease both; }
-.t-rbc { display: block; color: var(--white); }
-.t-plumbing { display: block; color: var(--blue); text-shadow: 0 0 70px rgba(42,180,232,0.4); }
-.t-civil { display: block; color: transparent; -webkit-text-stroke: 2px rgba(255,255,255,0.2); font-size: clamp(44px, 6.5vw, 96px); }
-.hero-divider { width: 72px; height: 3px; background: linear-gradient(90deg, var(--blue), transparent); margin: 26px 0; animation: fadeUp 0.7s 0.15s ease both; }
-.hero-sub { font-size: 16px; font-weight: 300; line-height: 1.85; color: rgba(180,195,210,0.85); max-width: 460px; margin-bottom: 40px; border-left: 2px solid rgba(42,180,232,0.4); padding-left: 18px; animation: fadeUp 0.7s 0.2s ease both; }
-.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; animation: fadeUp 0.7s 0.3s ease both; }
-.hero-stats { position: absolute; bottom: 0; right: 0; z-index: 2; display: flex; animation: fadeUp 0.7s 0.4s ease both; }
-.stat { padding: 28px 40px; text-align: center; border-left: 1px solid var(--border); border-top: 1px solid var(--border); background: rgba(5,7,8,0.75); backdrop-filter: blur(8px); }
-.stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; color: var(--blue); text-shadow: 0 0 24px rgba(42,180,232,0.35); }
-.stat-label { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--grey); margin-top: 5px; }
-@keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
-
-/* SW BAND */
-.sw-band { background: var(--dark2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 32px 80px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
-.sw-badge { display: flex; align-items: center; gap: 18px; }
-.sw-logo { width: 52px; height: 52px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.sw-logo svg { width: 26px; height: 26px; stroke: var(--black); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.sw-text h3 { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 2px; }
-.sw-text p { font-size: 13px; color: var(--grey); margin-top: 2px; }
-.sw-divider { width: 1px; height: 48px; background: var(--border); flex-shrink: 0; }
-.sw-stats { display: flex; gap: 36px; }
-.sw-stat { text-align: center; }
-.sw-stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 32px; color: var(--blue); line-height: 1; }
-.sw-stat-label { font-size: 11px; color: var(--grey); letter-spacing: 1px; margin-top: 3px; }
-
-/* TICKER */
-.ticker { background: var(--blue); padding: 14px 0; overflow: hidden; white-space: nowrap; }
-.ticker-inner { display: inline-flex; animation: ticker 30s linear infinite; }
-.ticker-item { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 4px; color: var(--black); padding: 0 32px; display: flex; align-items: center; gap: 14px; }
-.ticker-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(0,0,0,0.3); flex-shrink: 0; }
-@keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
-
-/* SECTIONS */
-section { padding: 96px 80px; }
-
-/* SERVICES */
-#services { background: var(--dark); }
-.services-intro { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 56px; flex-wrap: wrap; gap: 24px; }
-.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
-.svc-card { background: var(--dark2); padding: 40px 30px 36px; border-top: 3px solid rgba(42,180,232,0.1); transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; position: relative; overflow: hidden; cursor: default; }
-.svc-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 0; background: linear-gradient(to top, rgba(42,180,232,0.07), transparent); transition: height 0.4s; }
-.svc-card:hover::after { height: 100%; }
-.svc-card:hover { border-top-color: var(--blue); transform: translateY(-5px); box-shadow: 0 18px 50px rgba(0,0,0,0.5); }
-.svc-icon { width: 44px; height: 44px; margin-bottom: 20px; }
-.svc-icon svg { width: 38px; height: 38px; stroke: var(--blue); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; transition: opacity 0.3s; }
-.svc-card:hover .svc-icon svg { opacity: 1; }
-.svc-num { font-family: 'Bebas Neue', sans-serif; font-size: 50px; color: rgba(42,180,232,0.1); line-height: 1; margin-bottom: 14px; transition: color 0.3s; }
-.svc-card:hover .svc-num { color: rgba(42,180,232,0.22); }
-.svc-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
-.svc-card:hover h3 { color: var(--blue); }
-.svc-card p { font-size: 13px; color: var(--grey); line-height: 1.75; margin-bottom: 18px; }
-.svc-list { list-style: none; }
-.svc-list li { font-size: 13px; color: var(--lgrey); padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 9px; }
-.svc-list li::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--blue); flex-shrink: 0; }
-
-/* SYDNEY WATER */
-#sydney-water { background: var(--black); position: relative; overflow: hidden; }
-#sydney-water::before { content: 'SYDNEY WATER'; position: absolute; bottom: -20px; right: -20px; font-family: 'Bebas Neue', sans-serif; font-size: clamp(60px, 12vw, 180px); color: rgba(42,180,232,0.025); letter-spacing: 10px; white-space: nowrap; pointer-events: none; }
-.sw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 52px; align-items: start; }
-.sw-content p { font-size: 15px; font-weight: 300; line-height: 1.85; color: var(--lgrey); margin-bottom: 16px; }
-.sw-content strong { color: var(--white); font-weight: 600; }
-.sw-works { margin-top: 32px; }
-.sw-works h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
-.sw-work-item { display: flex; align-items: flex-start; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--border); }
-.sw-work-item:last-child { border-bottom: none; }
-.sw-work-icon { width: 34px; height: 34px; flex-shrink: 0; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
-.sw-work-icon svg { width: 17px; height: 17px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.sw-work-text h5 { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 3px; }
-.sw-work-text p { font-size: 13px; color: var(--grey); line-height: 1.5; }
-.sw-credentials { background: var(--dark2); border: 1px solid var(--border); border-top: 3px solid var(--blue); padding: 32px; }
-.sw-credentials h4 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: 2px; margin-bottom: 22px; }
-.cred-item { display: flex; align-items: center; gap: 13px; padding: 13px 0; border-bottom: 1px solid var(--border); }
-.cred-item:last-of-type { border-bottom: none; }
-.cred-check { width: 26px; height: 26px; border-radius: 50%; background: rgba(42,180,232,0.12); border: 1px solid rgba(42,180,232,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.cred-check svg { width: 13px; height: 13px; stroke: var(--blue); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-.cred-text { font-size: 14px; color: var(--lgrey); }
-.cred-text strong { color: var(--white); font-weight: 600; }
-
-/* CONTRACTED */
-#contracted { background: var(--dark); }
-.contracted-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 52px; }
-.cw-card { background: var(--dark2); padding: 32px 26px; border-left: 3px solid rgba(42,180,232,0.08); transition: border-color 0.3s, background 0.3s; }
-.cw-card:hover { border-left-color: var(--blue); background: rgba(42,180,232,0.04); }
-.cw-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
-.cw-card:hover h3 { color: var(--blue); }
-.cw-card p { font-size: 13px; color: var(--grey); line-height: 1.7; }
-
-/* PROJECTS */
-#projects { background: var(--black); }
-.projects-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 0; flex-wrap: wrap; gap: 24px; }
-
-/* REVIEWS */
-#reviews { background: var(--dark); }
-.rating-bar { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 26px 30px; background: var(--dark2); border: 1px solid var(--border); border-left: 4px solid var(--blue); margin-bottom: 4px; }
-.rating-big { font-family: 'Bebas Neue', sans-serif; font-size: 68px; line-height: 1; color: var(--blue); flex-shrink: 0; }
-.rating-info h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
-.rating-info p { font-size: 13px; color: var(--grey); }
-.g-badge { margin-left: auto; display: flex; align-items: center; gap: 9px; font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1px; color: var(--grey); }
-.g-circle { width: 32px; height: 32px; border-radius: 50%; background: var(--dark); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; color: var(--blue); }
-.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
-.review-card { background: var(--dark2); padding: 30px 26px; border-bottom: 3px solid transparent; transition: border-color 0.3s; }
-.review-card:hover { border-bottom-color: var(--blue); }
-.stars { font-size: 15px; letter-spacing: 2px; margin-bottom: 16px; }
-.review-text { font-size: 14px; line-height: 1.8; color: var(--lgrey); font-style: italic; font-weight: 300; margin-bottom: 22px; }
-.review-author { display: flex; align-items: center; gap: 11px; }
-.author-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--black); flex-shrink: 0; }
-.author-name { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
-.author-meta { font-size: 12px; color: var(--grey); margin-top: 2px; }
-
-/* CONTACT */
-#contact { background: var(--black); }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 52px; }
-.contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 26px; }
-.contact-icon { width: 48px; height: 48px; flex-shrink: 0; border: 1.5px solid rgba(42,180,232,0.35); display: flex; align-items: center; justify-content: center; }
-.contact-icon svg { width: 19px; height: 19px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.contact-detail h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--grey); margin-bottom: 5px; }
-.contact-detail a, .contact-detail p { font-size: 16px; font-weight: 500; color: var(--white); text-decoration: none; display: block; line-height: 1.5; transition: color 0.2s; }
-.contact-detail a:hover { color: var(--blue); }
-.contact-detail .sub { font-size: 12px; color: var(--grey); font-weight: 300; margin-top: 2px; }
-.contact-form { display: flex; flex-direction: column; gap: 13px; }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
-.form-group { display: flex; flex-direction: column; gap: 6px; }
-.form-group label { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--grey); }
-.form-group input, .form-group textarea, .form-group select { background: var(--dark2); border: 1px solid rgba(255,255,255,0.07); color: var(--white); padding: 12px 14px; font-family: 'Barlow', sans-serif; font-size: 16px; outline: none; transition: border-color 0.2s; -webkit-appearance: none; border-radius: 0; }
-.form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--blue); }
-.form-group textarea { resize: vertical; min-height: 108px; }
-.form-group select option { background: var(--dark2); }
-.form-submit { background: var(--blue); color: var(--black); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; padding: 16px 34px; border: none; cursor: pointer; transition: background 0.2s, transform 0.15s; align-self: flex-start; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
-.form-submit:hover { background: #3ec8ff; transform: translateY(-2px); }
-.form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-.form-msg { display: none; background: rgba(42,180,232,0.08); border: 1px solid rgba(42,180,232,0.3); color: #2ab4e8; padding: 13px 16px; margin-top: 14px; font-family: 'Barlow Condensed', sans-serif; font-size: 14px; letter-spacing: 1px; line-height: 1.5; }
-.form-msg a { color: var(--white); }
-
-/* FOOTER */
-footer { background: var(--dark2); border-top: 1px solid var(--border); padding: 44px 80px; }
-.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 48px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
-.footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 3px; }
-.footer-brand span { color: var(--blue); }
-.footer-brand p { font-family: 'Barlow', sans-serif; font-size: 13px; font-weight: 300; color: var(--grey); letter-spacing: 0; margin-top: 8px; max-width: 240px; line-height: 1.6; }
-.footer-cols { display: flex; gap: 52px; flex-wrap: wrap; }
-.footer-col h5 { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
-.footer-col a { display: block; font-size: 13px; color: var(--grey); text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
-.footer-col a:hover { color: var(--white); }
-.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-.footer-copy { font-size: 12px; color: var(--grey); }
-.footer-sw { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: var(--blue); }
-
-/* RESPONSIVE */
-@media (max-width: 960px) {
-  .top-bar { padding: 8px 20px; font-size: 12px; }
-  nav { padding: 0 20px; }
-  .nav-links { display: none; }
-  .hamburger { display: flex; }
-  section { padding: 60px 20px; }
-  .sw-band { padding: 24px 20px; }
-  #hero { padding: 60px 20px 120px; }
-  .hero-slice, .hero-slice2 { display: none; }
-  .hero-stats { position: absolute; bottom: 0; left: 0; right: 0; }
-  .hero-stats .stat { flex: 1; padding: 16px 10px; }
-  .stat-num { font-size: 34px; }
-  .services-grid, .contracted-grid, .reviews-grid { grid-template-columns: 1fr; }
-  .sw-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
-  .projects-header, .services-intro { flex-direction: column; align-items: flex-start; }
-  .form-row { grid-template-columns: 1fr; }
-  footer { padding: 32px 20px; }
-  .footer-top { flex-direction: column; }
-  .rating-bar { flex-direction: column; align-items: flex-start; }
-  .g-badge { margin-left: 0; }
-  .sw-stats { flex-wrap: wrap; gap: 16px; }
-  .sw-divider { display: none; }
-}
-</style>
-</head>
-<body>
-
-<!-- TOP BAR -->
-<div class="top-bar">
-  <div class="top-bar-left">
-    <div class="top-bar-item">
-      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
-      <a href="tel:0488052477">Riley — 0488 052 477</a>
-    </div>
-    <div class="top-bar-item">
-      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
-      <a href="tel:0428726985">Bailey — 0428 726 985</a>
-    </div>
-    <div class="top-bar-item">
-      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
-      <a href="tel:0493287442">Cooper — 0493 287 442</a>
-    </div>
-  </div>
-  <div class="top-bar-item">
-    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-    Open 24 Hours &nbsp;·&nbsp; Thirlmere NSW 2572
-  </div>
-</div>
-
-<!-- NAV -->
-<nav>
-  <a href="#hero" class="nav-logo">
-    <div class="nav-logo-circle" style="background:white;padding:3px;">
-      <img src="logo.jpg" alt="RBC Plumbing & Civil" style="width:38px;height:38px;object-fit:contain;border-radius:50%;display:block;"/>
-    </div>
-    <div class="nav-brand">
-      RBC <span>PLUMBING</span> & CIVIL
-      <small>Sydney Water Contractor</small>
-    </div>
-  </a>
-  <ul class="nav-links">
-    <li>
-      <a href="#services">Services <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></a>
-      <div class="dropdown">
-        <a href="#services">Water Infrastructure</a>
-        <a href="#services">Sewer Works</a>
-        <a href="#services">Stormwater</a>
-        <a href="#services">Civil Infrastructure</a>
-        <a href="#services">Pipe Laying</a>
-        <a href="#services">Excavation & Earthworks</a>
-      </div>
-    </li>
-    <li><a href="#sydney-water">Sydney Water</a></li>
-    <li><a href="#contracted">Contracted Works</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#reviews">Reviews</a></li>
-    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
-  </ul>
-  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-split"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-slice"></div>
-  <div class="hero-slice2"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-content">
-    <div class="hero-badge">
-      <div class="badge-dot"></div>
-      Approved Sydney Water Contractor · Thirlmere, NSW
-    </div>
-    <h1 class="hero-title">
-      <span class="t-rbc">RBC</span>
-      <span class="t-plumbing">PLUMBING</span>
-      <span class="t-civil">& CIVIL</span>
-    </h1>
-    <div class="hero-divider"></div>
-    <p class="hero-sub">Water and sewer infrastructure, stormwater, civil construction — contracted works delivered at scale across Greater Sydney.</p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-primary">Get a Quote</a>
-      <a href="#sydney-water" class="btn-ghost">Sydney Water Works</a>
-    </div>
-  </div>
-  <div class="hero-stats">
-    <div class="stat">
-      <div class="stat-num">4.5★</div>
-      <div class="stat-label">Google Rating</div>
-    </div>
-    <div class="stat">
-      <div class="stat-num">SW</div>
-      <div class="stat-label">Approved Contractor</div>
-    </div>
-    <div class="stat">
-      <div class="stat-num">24/7</div>
-      <div class="stat-label">Available</div>
-    </div>
-  </div>
+:root{color-scheme:light;--ink:#26292b;--soft:#4d565c;--blue:#0b6a99;--deep:#084f73;--pale:#e7f3f9;--line:#cfd8dd;--char:#2b2e31}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:104px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+a{color:var(--blue)}h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.1;text-wrap:balance}ul{padding:0;list-style:none}img,svg{display:block;max-width:100%}
+h1{font-size:clamp(34px,4.6vw,56px);font-weight:750;font-stretch:108%;letter-spacing:-.02em}h2{font-size:clamp(28px,3.2vw,40px);font-weight:720;letter-spacing:-.015em}h3{font-size:22px;font-weight:700}
+.w{max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}section{padding-block:clamp(52px,7vw,92px)}
+:focus-visible{outline:3px solid #f0a500;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none;border:2px solid var(--blue);cursor:pointer;font-family:inherit;font-size:17px;white-space:nowrap}.btn:hover{background:var(--deep);border-color:var(--deep)}.line{background:#fff;color:var(--blue)}.line:hover{background:var(--pale);color:var(--deep)}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}header .w{display:flex;align-items:center;gap:28px;min-height:92px}
+.logo img{width:140px;height:auto}nav{margin-left:auto;display:flex;gap:4px}nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:12px;font-size:16px;border-radius:6px}nav a:hover{background:var(--pale);color:var(--deep)}#menu,.who-call{display:none}
+.hero{padding:0;background:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-block:clamp(36px,5vw,64px) 28px}.hero p{font-size:19px;color:var(--soft);max-width:46ch}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.scene{width:100%;height:clamp(290px,31vw,460px)}
+.creds{background:var(--char);color:#fff}.creds ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;padding-block:26px}.creds b{display:block;font-size:19px;line-height:1.25}.creds span{color:#d3dadf;font-size:15px}
+.creds .four{grid-template-columns:repeat(4,minmax(0,1fr))}[hidden]{display:none!important}.blank{display:inline-block;border:2px dashed currentColor;border-radius:4px;padding:1px 8px;font-size:15px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 56px;margin-bottom:40px;align-items:end}.head p{color:var(--soft);max-width:56ch}
+.svc .w>article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:center;padding-block:32px;border-top:1px solid var(--line)}.svc .w>article h3{font-size:28px}.svc .w>article p{margin:10px 0 14px;color:var(--soft);max-width:58ch}.draw svg{width:100%;border-radius:8px}
+.svc ul,.more ul{display:grid;gap:6px 24px}.svc .w>article ul{grid-template-columns:repeat(2,minmax(0,1fr))}.svc li,.more li{padding-left:20px;position:relative}.svc li:before,.more li:before{content:"";position:absolute;left:0;top:.52em;width:9px;height:9px;border-radius:50%;border:2.5px solid var(--blue)}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;border-top:1px solid var(--line);padding-top:32px}.more h3{margin-bottom:14px}
+.cap{background:var(--pale)}table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden}th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child>*{border-bottom:0}thead th{background:var(--char);color:#fff;font-weight:600;font-size:15px}tbody th{font-weight:680;font-size:18px;width:30%}td:nth-child(2){font-weight:600;white-space:nowrap;width:20%}
+.bar{display:block;height:16px;border-radius:8px;background:#e3e9ec;position:relative}.bar i{position:absolute;top:0;bottom:0;border-radius:8px;background:linear-gradient(#4fb0da,var(--blue))}.yes{color:var(--soft);font-size:15px}.src{margin-top:16px;font-size:15px;color:var(--soft);max-width:80ch}
+.who ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.who li{border-top:3px solid var(--char);padding-top:16px}.who p{margin-top:8px;color:var(--soft)}
+.jobs{background:#f3f5f6}.jobs .head:has(+[hidden]){margin-bottom:0;align-items:center}.slots{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:16px}.slots li{border:2px dashed #7d8890;border-radius:8px;background:#fff;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px 16px;min-height:190px}.slots .big{grid-row:span 2}.slots svg{width:84px;margin-bottom:8px}.slots span{color:var(--soft);font-size:15px}
+.con .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px 72px}.ppl li{display:flex;justify-content:space-between;align-items:center;gap:12px 16px;padding-block:16px;border-bottom:1px solid var(--line)}.ppl b{display:block;font-size:19px}.ppl span{color:var(--soft);font-size:16px}.ppl b{color:var(--ink)}dl{margin:24px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px}dt{font-weight:680;padding-block:10px}dd{margin:0;padding-block:10px}dd a{overflow-wrap:anywhere;display:inline-block;padding-block:11px;margin-block:-11px}
+form{background:var(--pale);border-radius:10px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}form>*{grid-column:1/-1}.half{grid-column:span 1}label{display:block;font-weight:620;margin-bottom:6px;font-size:16px}input,select,textarea{width:100%;font:inherit;font-size:17px;padding:11px 12px;min-height:48px;border:1px solid #6f7c84;border-radius:6px;background:#fff;color:var(--ink)}textarea{min-height:120px;resize:vertical}::placeholder{color:#5f6a71;opacity:1}.how{font-size:16px;color:var(--soft)}.how a{white-space:nowrap}#msg{font-weight:600}#msg:empty{display:none}#msg.bad{color:#a3200d}
+footer{background:var(--char);color:#fff;padding-block:52px 32px}footer .w{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:36px 56px}footer .logo{background:#fff;border-radius:8px;padding:14px 18px;place-self:start}footer .logo img{width:170px}footer b{display:block;margin-bottom:8px;font-size:18px}footer a{color:#fff;display:block;padding-block:7px;overflow-wrap:anywhere;text-underline-offset:3px}footer p{margin-bottom:8px}.end{grid-column:1/-1;border-top:1px solid #5a6167;padding-top:20px;font-size:15px;color:#d3dadf}
+@media(max-width:1020px){#menu{display:inline-flex;margin-left:auto}nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 16px 16px;box-shadow:0 14px 24px #0002}nav.open{display:flex}nav a{padding:14px 8px;font-size:18px;border-bottom:1px solid var(--line);border-radius:0}header .w{gap:10px}#menu,.top-call{padding-inline:18px}footer .w{grid-template-columns:repeat(2,minmax(0,1fr))}.con .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.creds .four{grid-template-columns:repeat(2,minmax(0,1fr))}.more{gap:32px 28px}}
+@media(max-width:760px){header .w{min-height:80px}.logo img{width:124px}.hero .w,.head,.svc .w>article,.more,.who ul,.creds ul{grid-template-columns:minmax(0,1fr)}.svc .w>article{align-items:start}.slots{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.slots .big{grid-row:auto}th,td{padding:14px 12px}td:nth-child(3),thead th:nth-child(3){display:none}tbody th{width:auto;font-size:17px}}
+@media(max-width:520px){.num{display:none}.who-call{display:inline}#menu,.top-call{padding-inline:13px;font-size:16px}.svc .w>article ul,footer .w{grid-template-columns:minmax(0,1fr)}.half{grid-column:1/-1}.cta .btn{flex:1 1 100%}.ppl li{flex-wrap:wrap}.ppl .btn{width:100%}.creds b{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body id="top">
+<header><div class="w"><a class="logo" href="#top"><img src="data:image/jpeg;base64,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" width="416" height="232" alt="RBC Plumbing & Civil, home"></a>
+<button class="btn line" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#services">Services</a><a href="#capability">Capability</a><a href="#clients">Who we work for</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="btn top-call" href="tel:0488052477" aria-label="Call Riley 0488 052 477"><span class="num">0488 052 477</span><span class="who-call">Call Riley</span></a></div></header>
+<main>
+<section class="hero"><div class="w"><h1>Water, sewer and civil works across Greater Sydney</h1><div><p>RBC Plumbing &amp; Civil builds water mains, sewer mains, stormwater and civil infrastructure for developers and builders.</p><div class="cta"><a class="btn" href="#enquiry">Request a quote</a><a class="btn line" href="tel:0488052477">Call Riley 0488 052 477</a></div></div></div>
+<svg class="scene" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Cutaway drawing: an excavator lowers a pipe into a shored trench between a water main with a buried valve and a sewer maintenance hole">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d7ebf5"/></linearGradient><linearGradient id="soil" x2="0" y2="1"><stop stop-color="#d3bea4"/><stop offset="1" stop-color="#b79d7f"/></linearGradient><linearGradient id="pvc" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#dfe5e8"/><stop offset="1" stop-color="#98a3ab"/></linearGradient><linearGradient id="wm" x2="0" y2="1"><stop stop-color="#8fd0ec"/><stop offset=".4" stop-color="#1c86bd"/><stop offset="1" stop-color="#0f5b84"/></linearGradient></defs>
+<rect width="1440" height="170" fill="url(#sky)"/>
+<g fill="#c3dcea"><path d="M0 170v-46l60-34 60 34v46zM140 170v-60h90v60zM250 170v-40l54-30 54 30v40zM1130 170v-52h70v52zM1330 170v-44l55-32 55 32v44z"/><path d="M430 170V84h6v86zM520 170V84h6v86zM430 84h96v6h-96zM430 120h96v5h-96z"/></g>
+<rect y="166" width="1440" height="294" fill="url(#soil)"/><rect y="166" width="1440" height="14" fill="#34373a"/><rect y="180" width="1440" height="16" fill="#8e8a84"/>
+<g fill="#a68b6c" opacity=".55"><ellipse cx="90" cy="410" rx="26" ry="9"/><ellipse cx="250" cy="330" rx="18" ry="7"/><ellipse cx="380" cy="420" rx="30" ry="10"/><ellipse cx="1120" cy="300" rx="22" ry="8"/><ellipse cx="1300" cy="400" rx="30" ry="10"/><ellipse cx="1220" cy="250" rx="16" ry="6"/></g>
+<rect y="256" width="548" height="28" fill="url(#wm)"/><g fill="#2c2f32"><rect x="120" y="249" width="12" height="42"/><rect x="330" y="249" width="12" height="42"/><rect x="536" y="246" width="16" height="48"/><path d="M470 250h40v40h-40z"/><rect x="485" y="170" width="10" height="70"/><rect x="468" y="160" width="44" height="12" rx="2"/><path d="M474 238h32v12h-32z"/></g>
+<path d="M0 372l606 6v42L0 414zM0 372" fill="url(#pvc)"/><path d="M890 381h550v42H890z" fill="url(#pvc)"/><g fill="#98a3ab"><rect x="196" y="368" width="16" height="52"/><rect x="1200" y="376" width="16" height="52"/></g>
+<path d="M596 166h304v270H596z" fill="#efe6da"/><path d="M596 412h304v24H596z" fill="#d9c08f"/><path d="M596 166h304v14H596z" fill="#efe6da"/>
+<path d="M596 378h84v42h-84zM820 381h80v42h-80z" fill="url(#pvc)"/><rect x="670" y="372" width="16" height="54" fill="#98a3ab"/>
+<g fill="#5c666d"><path d="M596 150h16v286h-16zM884 150h16v286h-16z"/></g><g fill="#7f8a92"><path d="M600 150h5v286h-5zM888 150h5v286h-5z"/></g><g fill="#c9a227"><rect x="612" y="206" width="272" height="10"/><rect x="612" y="334" width="272" height="10"/></g>
+<g stroke="#2c2f32" stroke-width="3" fill="none"><path d="M752 118v106M752 224l-46 38M752 224l46 38"/></g><rect x="672" y="262" width="160" height="42" fill="url(#pvc)"/><rect x="822" y="256" width="16" height="54" fill="#98a3ab"/>
+<path d="M936 180h100v252H936z" fill="#8b949b"/><path d="M952 180h68v236h-68z" fill="#eef2f4"/><path d="M1002 180h18v236h-18z" fill="#d3dbe0"/><path d="M952 392h68v24h-68z" fill="#8ccbe6"/><rect x="954" y="160" width="64" height="14" rx="2" fill="#2c2f32"/><path d="M953 214h15M953 244h15M953 274h15M953 304h15M953 334h15M953 364h15" stroke="#2c2f32" stroke-width="5"/>
+<g><rect x="1090" y="140" width="196" height="27" rx="13" fill="#2c2f32"/><g fill="#6b757d"><circle cx="1106" cy="153" r="8"/><circle cx="1140" cy="153" r="6"/><circle cx="1172" cy="153" r="6"/><circle cx="1204" cy="153" r="6"/><circle cx="1236" cy="153" r="6"/><circle cx="1270" cy="153" r="8"/></g><rect x="1150" y="126" width="76" height="15" fill="#4a5056"/><path d="M1104 126V66q0-8 8-8h62l14 24h96q8 0 8 8v36z" fill="#1c86bd"/><path d="M1188 82h96q8 0 8 8v10h-98z" fill="#4fb0da"/><path d="M1114 68h48l12 34h-60z" fill="#d7ebf5"/><path d="M1114 68h20l14 34h-34z" fill="#fff"/><path d="M1112 112L980 8l-22-2-8 16 150 108z" fill="#1c86bd"/><path d="M1106 106L978 8l-20-2 144 110z" fill="#4fb0da"/><path d="M978 26L960 6 760 84l-10 20 18 6z" fill="#14709f"/><circle cx="962" cy="16" r="8" fill="#2c2f32"/><path d="M1060 96L930 46" stroke="#2c2f32" stroke-width="6"/><path d="M738 92h30v26h-30z" fill="#2c2f32"/></g>
+<g font-family="Archivo,Arial,sans-serif" font-weight="650" font-size="20" fill="#26292b"><text x="452" y="318">Water main</text><text x="452" y="360">Sewer main</text><text x="1052" y="232">Maintenance hole</text><text x="686" y="364">Shored trench</text></g>
+</svg>
 </section>
-
-<!-- SW CREDENTIAL BAND -->
-<div class="sw-band reveal">
-  <div class="sw-badge">
-    <div class="sw-logo">
-      <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-    </div>
-    <div class="sw-text">
-      <h3>Approved Sydney Water Contractor</h3>
-      <p>Licensed to undertake water and sewer infrastructure works on behalf of Sydney Water</p>
-    </div>
-  </div>
-  <div class="sw-divider"></div>
-  <div class="sw-stats">
-    <div class="sw-stat"><div class="sw-stat-num">W+S</div><div class="sw-stat-label">Water & Sewer Licensed</div></div>
-    <div class="sw-stat"><div class="sw-stat-num">NSW</div><div class="sw-stat-label">Greater Sydney</div></div>
-    <div class="sw-stat"><div class="sw-stat-num">24/7</div><div class="sw-stat-label">Response</div></div>
-  </div>
-</div>
-
-<!-- TICKER -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-inner" id="tickerInner">
-    <span class="ticker-item">Water Infrastructure <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Sewer Mains <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Sydney Water Contractor <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Stormwater <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Civil Construction <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Pipe Laying <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Contracted Works <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Thirlmere NSW <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Water Infrastructure <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Sewer Mains <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Sydney Water Contractor <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Stormwater <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Civil Construction <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Pipe Laying <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Contracted Works <span class="ticker-dot"></span></span>
-    <span class="ticker-item">Thirlmere NSW <span class="ticker-dot"></span></span>
-  </div>
-</div>
-
-<!-- SERVICES -->
-<section id="services">
-  <div class="services-intro">
-    <div>
-      <div class="section-label reveal">What We Do</div>
-      <h2 class="section-title reveal">Infrastructure Services</h2>
-      <p class="section-sub reveal">Contracted water, sewer, stormwater and civil works delivered across Greater Sydney by an approved, experienced team.</p>
-    </div>
-    <a href="#contact" class="btn-ghost reveal">Request a Quote</a>
-  </div>
-  <div class="services-grid reveal">
-    <div class="svc-card">
-      <div class="svc-num">01</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></div>
-      <h3>Water Infrastructure</h3>
-      <p>Construction, alteration and renewal of water main pipelines for public and private projects.</p>
-      <ul class="svc-list">
-        <li>New water pipeline construction</li>
-        <li>Water main alterations & deviations</li>
-        <li>Renewals and upgrades</li>
-        <li>Service connections & drillings</li>
-        <li>Main to meter piping</li>
-      </ul>
-    </div>
-    <div class="svc-card">
-      <div class="svc-num">02</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 22V8"/><path d="m5 12-3 3 3 3"/><path d="m19 12 3 3-3 3"/><path d="M2 15h20"/><path d="M12 8a4 4 0 0 0-4-4H4"/><path d="M12 8a4 4 0 0 1 4-4h4"/></svg></div>
-      <h3>Sewer Works</h3>
-      <p>Full sewer infrastructure from new main construction through to maintenance holes and concrete encasements.</p>
-      <ul class="svc-list">
-        <li>New wastewater main construction</li>
-        <li>Alterations, deviations & renewals</li>
-        <li>Maintenance holes & shafts</li>
-        <li>Junction cut-ins & property connections</li>
-        <li>Concrete sewer encasements</li>
-      </ul>
-    </div>
-    <div class="svc-card">
-      <div class="svc-num">03</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M2 22h20"/><path d="M6.87 2h10.26l1.5 5H5.37l1.5-5Z"/><path d="M12 7v8"/><path d="M8 22V11a4 4 0 0 1 8 0v11"/></svg></div>
-      <h3>Stormwater</h3>
-      <p>Design and construction of stormwater drainage systems and easements for residential, commercial and civil projects.</p>
-      <ul class="svc-list">
-        <li>Stormwater main construction</li>
-        <li>Upgrades, deviations & renewals</li>
-        <li>In-situ, junction and kerb inlet pits</li>
-        <li>Easement works</li>
-        <li>Connection to existing systems</li>
-      </ul>
-    </div>
-    <div class="svc-card">
-      <div class="svc-num">04</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
-      <h3>Civil Infrastructure</h3>
-      <p>Large-scale civil works and contracted packages across South-West and Greater Sydney.</p>
-      <ul class="svc-list">
-        <li>Civil contract packages</li>
-        <li>Bulk earthworks & site prep</li>
-        <li>Road-related drainage</li>
-        <li>Subdivision infrastructure</li>
-        <li>Trench excavation at scale</li>
-      </ul>
-    </div>
-    <div class="svc-card">
-      <div class="svc-num">05</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-      <h3>Pipe Laying</h3>
-      <p>Specialist large diameter pipe laying for water, sewer and stormwater mains.</p>
-      <ul class="svc-list">
-        <li>Large diameter concrete pipe</li>
-        <li>PVC pressure & gravity mains</li>
-        <li>HDPE pipe installation</li>
-        <li>Ductile iron mains</li>
-        <li>Trenchless & open cut methods</li>
-      </ul>
-    </div>
-    <div class="svc-card">
-      <div class="svc-num">06</div>
-      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-      <h3>Excavation & Earthworks</h3>
-      <p>Modern excavator fleet for bulk earthworks, trenching and site preparation on contracted projects.</p>
-      <ul class="svc-list">
-        <li>Bulk excavation</li>
-        <li>Trench shoring & safety systems</li>
-        <li>Machine hire with operator</li>
-        <li>Rock breaking & removal</li>
-        <li>Site reinstatement & restoration</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- SYDNEY WATER -->
-<section id="sydney-water">
-  <div class="section-label reveal">Approved Contractor</div>
-  <h2 class="section-title reveal">Sydney Water Works</h2>
-  <div class="sw-grid">
-    <div class="sw-content reveal">
-      <p>RBC Plumbing & Civil is an <strong>approved Sydney Water contractor</strong>, licensed to carry out water and sewer infrastructure works on behalf of Sydney Water across Greater Sydney.</p>
-      <p>Our contractor approval means we operate within Sydney Water's strict quality, safety and compliance framework — giving developers, builders and water servicing coordinators confidence that works will be certified and compliant from day one.</p>
-      <p>From <strong>minor works</strong> through to full main construction, alterations and upgrades — our team has the licensing, equipment and experience to deliver to Sydney Water specification.</p>
-      <div class="sw-works">
-        <h4>Sydney Water Scope of Works</h4>
-        <div class="sw-work-item">
-          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></div>
-          <div class="sw-work-text">
-            <h5>Water Main Works</h5>
-            <p>New construction, alterations, deviations, renewals and upgrades to Sydney Water's water main network.</p>
-          </div>
-        </div>
-        <div class="sw-work-item">
-          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><path d="M12 22V8"/><path d="M5 12l-3 3 3 3"/><path d="M19 12l3 3-3 3"/><path d="M2 15h20"/></svg></div>
-          <div class="sw-work-text">
-            <h5>Sewer Infrastructure</h5>
-            <p>New sewer mains, maintenance holes, junction connections and encasements to Sydney Water specification.</p>
-          </div>
-        </div>
-        <div class="sw-work-item">
-          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-          <div class="sw-work-text">
-            <h5>Minor Works</h5>
-            <p>Sydney Water minor works packages including service connections, repairs and small-scale infrastructure.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="sw-credentials reveal">
-      <h4>Contractor Credentials</h4>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>Sydney Water Approved Contractor</strong> — Licensed for water and sewer works</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>NSW Licensed Plumbers</strong> — Full drainage, water and gas licensing</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>WHS Compliant</strong> — Site-specific safety management plans on every job</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>Fully Insured</strong> — Public liability and contractor's all-risk cover</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>Modern Plant & Equipment</strong> — Owned fleet of excavators and specialist gear</div>
-      </div>
-      <div class="cred-item">
-        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
-        <div class="cred-text"><strong>24/7 Availability</strong> — Emergency and after-hours response capability</div>
-      </div>
-      <div style="margin-top:26px;">
-        <a href="#contact" class="btn-primary">Enquire About Sydney Water Works</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTRACTED WORKS -->
-<section id="contracted">
-  <div class="section-label reveal">Who We Work With</div>
-  <h2 class="section-title reveal">Contracted Works</h2>
-  <p class="section-sub reveal">RBC's work is predominantly contracted infrastructure — working directly with developers, head contractors, councils and Sydney Water on ongoing and project-based packages.</p>
-  <div class="contracted-grid reveal">
-    <div class="cw-card">
-      <h3>Developers & Subdivisions</h3>
-      <p>End-to-end water, sewer and stormwater infrastructure for residential and commercial subdivision developments — from design coordination through to Sydney Water connection and certification.</p>
-    </div>
-    <div class="cw-card">
-      <h3>Head Contractors</h3>
-      <p>Reliable civil subcontract packages for tier 1 and tier 2 head contractors. We operate to programme, maintain compliance documentation and communicate clearly with site management teams.</p>
-    </div>
-    <div class="cw-card">
-      <h3>Sydney Water Direct</h3>
-      <p>Contracted minor works and infrastructure packages directly for Sydney Water — water main renewals, sewer upgrades, service connections and emergency response works.</p>
-    </div>
-    <div class="cw-card">
-      <h3>Councils & Local Government</h3>
-      <p>Stormwater upgrades, drainage infrastructure and civil works for local councils across South-West and Greater Sydney, delivered in compliance with council and regulatory standards.</p>
-    </div>
-    <div class="cw-card">
-      <h3>Water Servicing Coordinators</h3>
-      <p>Supporting WSCs through the full construction process — from approved plans to certified, compliant works ready for Sydney Water connection.</p>
-    </div>
-    <div class="cw-card">
-      <h3>Commercial Builders</h3>
-      <p>Water, sewer and drainage services for commercial new-builds and fitouts — experienced in coordinating with structural and building teams on time-critical construction programmes.</p>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="projects-header">
-    <div>
-      <div class="section-label reveal">Our Work</div>
-      <h2 class="section-title reveal">Projects & Site Footage</h2>
-      <p class="section-sub reveal">See our latest water, sewer and civil projects, with footage straight from site, on our Instagram.</p>
-    </div>
-    <a href="https://www.instagram.com/rbcplumbingcivil" target="_blank" rel="noopener" class="btn-ghost reveal">View Instagram</a>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section id="reviews">
-  <div class="section-label reveal">Reputation</div>
-  <h2 class="section-title reveal">Client Reviews</h2>
-  <div class="rating-bar reveal">
-    <div class="rating-big">4.5</div>
-    <div class="rating-info">
-      <h4>Google Rating</h4>
-      <p>★★★★½ — Based on Google Reviews · RBC Plumbing, Thirlmere NSW</p>
-    </div>
-    <div class="g-badge"><div class="g-circle">G</div> Google Reviews</div>
-  </div>
-  <div class="reviews-grid reveal">
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"Riley came, quoted the job and walked the client through the entire process. Very impressed with the team — quality work and honest rates."</p>
-      <div class="review-author">
-        <div class="author-avatar">A</div>
-        <div><div class="author-name">ALO Concrete Cutting</div><div class="author-meta">Google Review · Verified</div></div>
-      </div>
-    </div>
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"Great service, prompt and fair pricing. Couldn't fault the work or the team. Would recommend RBC to anyone looking for reliable tradespeople."</p>
-      <div class="review-author">
-        <div class="author-avatar">E</div>
-        <div><div class="author-name">Eric Tsingos</div><div class="author-meta">Google Review · Verified</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-label reveal">Get in Touch</div>
-  <h2 class="section-title reveal">Contact & Enquiries</h2>
-  <div class="contact-grid">
-    <div class="reveal">
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
-        <div class="contact-detail"><h4>Riley Nairn — Director</h4><a href="tel:0488052477">0488 052 477</a><div class="sub">Quote & Contract Enquiries</div></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
-        <div class="contact-detail"><h4>Bailey Nairn — Director</h4><a href="tel:0428726985">0428 726 985</a><div class="sub">Site & Operations Enquiries</div></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
-        <div class="contact-detail"><h4>Cooper Nairn — Director</h4><a href="tel:0493287442">0493 287 442</a><div class="sub">General Enquiries</div></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-        <div class="contact-detail"><h4>Email</h4><a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-        <div class="contact-detail"><h4>Address</h4><p>3 Alma Place, Thirlmere NSW 2572</p></div>
-      </div>
-      <div class="contact-item">
-        <div class="contact-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
-        <div class="contact-detail"><h4>Instagram</h4><a href="https://instagram.com/rbcplumbingcivil" target="_blank" rel="noopener">@rbcplumbingcivil</a></div>
-      </div>
-    </div>
-    <div class="reveal">
-      <form class="contact-form" id="contactForm" name="enquiry" novalidate>
-        <div class="form-row">
-          <div class="form-group"><label for="fname">Full Name</label><input type="text" id="fname" name="name" placeholder="John Smith" required/></div>
-          <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX"/></div>
-        </div>
-        <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="hello@yourcompany.com.au" required/></div>
-        <div class="form-group">
-          <label for="service">Type of Work</label>
-          <select id="service" name="service">
-            <option value="">Select a service…</option>
-            <option>Sydney Water — Water Main Works</option>
-            <option>Sydney Water — Sewer Works</option>
-            <option>Sydney Water — Minor Works</option>
-            <option>Stormwater Infrastructure</option>
-            <option>Civil Construction Package</option>
-            <option>Pipe Laying</option>
-            <option>Excavation & Earthworks</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-group"><label for="company">Company / Organisation</label><input type="text" id="company" name="company" placeholder="Builder, Developer, Council, WSC…"/></div>
-        <div class="form-group"><label for="message">Project Details</label><textarea id="message" name="message" placeholder="Location, scope of works, timeline, any Sydney Water reference numbers…"></textarea></div>
-        <button type="submit" class="form-submit" id="submitBtn">Send Enquiry</button>
-        <div id="formMsg" class="form-msg" role="status"></div>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-top">
-    <div class="footer-brand">
-      RBC <span>PLUMBING</span> & CIVIL
-      <p>Approved Sydney Water Contractor. Water, sewer, stormwater and civil infrastructure across Greater Sydney.</p>
-    </div>
-    <div class="footer-cols">
-      <div class="footer-col">
-        <h5>Services</h5>
-        <a href="#services">Water Infrastructure</a>
-        <a href="#services">Sewer Works</a>
-        <a href="#services">Stormwater</a>
-        <a href="#services">Civil Infrastructure</a>
-        <a href="#services">Pipe Laying</a>
-        <a href="#services">Excavation</a>
-      </div>
-      <div class="footer-col">
-        <h5>Company</h5>
-        <a href="#sydney-water">Sydney Water Works</a>
-        <a href="#contracted">Contracted Works</a>
-        <a href="#projects">Projects</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="footer-col">
-        <h5>Contact</h5>
-        <a href="tel:0488052477">Riley Nairn — 0488 052 477</a>
-        <a href="tel:0428726985">Bailey Nairn — 0428 726 985</a>
-        <a href="tel:0493287442">Cooper Nairn — 0493 287 442</a>
-        <a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a>
-        <a href="https://instagram.com/rbcplumbingcivil" target="_blank" rel="noopener">@rbcplumbingcivil</a>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div class="footer-copy">© 2026 RBC Plumbing & Civil Pty Ltd · Thirlmere NSW 2572 · All rights reserved</div>
-    <div class="footer-sw">Approved Sydney Water Contractor</div>
-  </div>
-</footer>
-
+<div class="creds"><ul class="w"><li><b data-sw="listed">Listed constructor, major works</b><span>Also listed for minor sewer works</span></li><li><b>Water DN 100 to 375</b><span>Sewer DN 150 to 300</span></li><li><b>ABN 66 634 488 538</b><span>RBC Plumbing &amp; Civil Pty Ltd</span></li><li data-show="licence" hidden><b>NSW licence <span class="blank">to be supplied</span></b><span>Number to come from RBC</span></li></ul></div>
+<section id="services" class="svc"><div class="w"><div class="head"><h2>Services by type of work</h2><p>Contracted water, sewer, stormwater and civil works, from a single connection through to full infrastructure packages.</p></div><article id="water"><div class="draw"><svg viewBox="0 0 480 220" role="img" aria-label="Drawing of a water main with a valve and a service connection"><rect width="480" height="220" fill="#e7f3f9"/><rect y="70" width="480" height="150" fill="#cdb79c"/><rect y="62" width="480" height="12" fill="#3a3d40"/><rect y="140" width="480" height="14" fill="#1c86bd"/><rect y="128" width="480" height="44" fill="#1c86bd"/><rect y="134" width="480" height="9" fill="#7cc6e8"/><rect y="160" width="480" height="12" fill="#11618c"/><g fill="#2c2f32"><rect x="118" y="120" width="14" height="60"/><rect x="188" y="120" width="14" height="60"/><path d="M132 128h56v44h-56z"/><rect x="153" y="66" width="14" height="66"/><rect x="138" y="54" width="44" height="12" rx="3"/></g><rect x="137" y="133" width="46" height="8" fill="#5a5f64"/><g fill="#e9eef1" stroke="#8b949b" stroke-width="2"><path d="M330 128V96h100V80h14v30H344v18z"/></g><rect x="318" y="122" width="38" height="56" rx="4" fill="#2c2f32"/><rect x="424" y="44" width="34" height="38" rx="4" fill="#2c2f32"/><rect x="430" y="50" width="22" height="12" fill="#e7f3f9"/></svg></div><div><h3>Water mains</h3><p>New water mains, and alterations, deviations, renewals and upgrades to existing ones, for public and private projects.</p><ul><li>New water main construction</li><li>Alterations and deviations</li><li>Renewals and upgrades</li><li>Service connections</li><li>Main to meter piping</li></ul></div></article><article id="sewer"><div class="draw"><svg viewBox="0 0 480 220" role="img" aria-label="Drawing of a sewer main entering a maintenance hole"><rect width="480" height="220" fill="#e7f3f9"/><rect y="46" width="480" height="174" fill="#cdb79c"/><rect y="40" width="480" height="10" fill="#3a3d40"/><path d="M0 146l230 8v40L0 186zM320 158l160 6v40l-160-6z" fill="#dfe5e8"/><path d="M0 150l230 8v9L0 159zM320 162l160 6v9l-160-6z" fill="#fff"/><path d="M0 176l230 8v10L0 186zM320 188l160 6v10l-160-6z" fill="#a9b3ba"/><rect x="96" y="143" width="16" height="50" fill="#a9b3ba"/><path d="M214 46h122v164H214z" fill="#8b949b"/><path d="M232 46h86v146h-86z" fill="#eef2f4"/><path d="M232 168h86v24h-86z" fill="#9ccfe6"/><path d="M296 46h22v146h-22z" fill="#d5dde2"/><rect x="238" y="34" width="74" height="12" rx="2" fill="#2c2f32"/><g stroke="#2c2f32" stroke-width="5"><path d="M233 78h18M233 102h18M233 126h18M233 150h18"/></g></svg></div><div><h3>Sewer mains</h3><p>Sewer construction from new mains through to maintenance holes, property connections and concrete encasements.</p><ul><li>New wastewater mains</li><li>Alterations, deviations and renewals</li><li>Maintenance holes and shafts</li><li>Junction cut-ins and property connections</li><li>Concrete sewer encasements</li></ul></div></article><article id="stormwater"><div class="draw"><svg viewBox="0 0 480 220" role="img" aria-label="Drawing of a kerb inlet pit draining to a stormwater pipe"><rect width="480" height="220" fill="#e7f3f9"/><path d="M0 70h250l10 14h220v136H0z" fill="#cdb79c"/><path d="M0 62h238v14H0z" fill="#c9d0d4"/><path d="M262 84h218v14H262z" fill="#3a3d40"/><path d="M176 62h86v134h-86z" fill="#8b949b"/><path d="M190 76h58v106h-58z" fill="#2c2f32"/><path d="M190 146h58v36h-58z" fill="#1c86bd"/><path d="M238 62h26v22h-26z" fill="#2c2f32"/><path d="M170 54h96v10h-96z" fill="#5a5f64"/><path d="M0 134h176v46H0z" fill="#b9c2c8"/><path d="M0 140h176v9H0z" fill="#e3e8eb"/><path d="M0 168h176v12H0z" fill="#8b949b"/><g fill="none" stroke="#1c86bd" stroke-width="6" stroke-linecap="round"><path d="M430 76c-60 8-110 4-160 6M400 64c-44 6-80 4-116 6"/></g></svg></div><div><h3>Stormwater</h3><p>Stormwater drainage and easement works for residential, commercial and civil projects.</p><ul><li>Stormwater main construction</li><li>Upgrades, deviations and renewals</li><li>In-situ, junction and kerb inlet pits</li><li>Easement works</li><li>Connection to existing systems</li></ul></div></article><div class="more"><article id="civil"><h3>Civil infrastructure</h3><ul><li>Civil contract packages</li><li>Bulk earthworks and site preparation</li><li>Road-related drainage</li><li>Subdivision infrastructure</li><li>Trench excavation</li></ul></article><article id="pipe-laying"><h3>Pipe laying</h3><ul><li>Concrete pipe</li><li>PVC pressure and gravity mains</li><li>HDPE pipe installation</li><li>Ductile iron mains</li><li>Open cut methods</li></ul></article><article id="excavation"><h3>Excavation and earthworks</h3><ul><li>Bulk excavation</li><li>Trench shoring and safety systems</li><li>Machine hire with operator</li><li>Rock breaking and removal</li><li>Site reinstatement and restoration</li></ul></article></div></div></section>
+<section id="capability" class="cap"><div class="w"><div class="head"><h2>What we are listed to build</h2><p>DN is the nominal pipe diameter in millimetres.</p></div><table><thead><tr><th scope="col">Work</th><th scope="col">Size range</th><th scope="col">On a scale of DN 0 to 400</th></tr></thead><tbody><tr><th scope="row">Water mains</th><td>DN 100 to 375</td><td><span class="bar" aria-hidden="true"><i style="left:25.00%;width:68.75%"></i></span></td></tr><tr><th scope="row">Sewer mains</th><td>DN 150 to 300</td><td><span class="bar" aria-hidden="true"><i style="left:37.50%;width:37.50%"></i></span></td></tr><tr><th scope="row">Recycled water mains</th><td>DN 65 to 375</td><td><span class="bar" aria-hidden="true"><i style="left:16.25%;width:77.50%"></i></span></td></tr><tr><th scope="row">Pressure sewer systems</th><td>Listed</td><td><span class="yes">No size range given</span></td></tr><tr><th scope="row">PE pipe systems</th><td>Listed</td><td><span class="yes">No size range given</span></td></tr><tr><th scope="row">Minor sewer works</th><td>Listed</td><td><span class="yes">No size range given</span></td></tr></tbody></table><p class="src" data-sw="source">From the public list of constructors for major works. Being listed is not an endorsement.</p></div></section>
+<section id="clients" class="who"><div class="w"><div class="head"><h2>Who we work for</h2><p>Most of our work is contracted infrastructure, on ongoing and project-based packages.</p></div><ul><li><h3>Developers and subdivisions</h3><p>Water, sewer and stormwater infrastructure for residential and commercial subdivisions.</p></li><li><h3>Builders and head contractors</h3><p>Civil and wet-services subcontract packages, coordinated with your site team and programme.</p></li><li><h3>Water servicing coordinators</h3><p>Construction support from approved plans through to connection.</p></li></ul></div></section>
+<section id="projects" class="jobs"><div class="w"><div class="head"><h2>Projects</h2><p>Recent site work is on Instagram at <a href="https://www.instagram.com/rbcplumbingcivil" rel="noopener">@rbcplumbingcivil</a>.</p></div><ul class="slots" data-show="photos" hidden><li class="big"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M6 66l28-30 20 20 16-14 44 24" fill="none" stroke="#7d8890" stroke-width="3" stroke-linejoin="round"/><circle cx="88" cy="22" r="8" fill="none" stroke="#7d8890" stroke-width="3"/></svg><b>Photo slot: main or trench job</b><span>Pipe in the ground, shoring in, crew in PPE</span></li><li class=""><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M6 66l28-30 20 20 16-14 44 24" fill="none" stroke="#7d8890" stroke-width="3" stroke-linejoin="round"/><circle cx="88" cy="22" r="8" fill="none" stroke="#7d8890" stroke-width="3"/></svg><b>Photo slot: maintenance hole or pit</b><span>Finished work before backfill</span></li><li class=""><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M6 66l28-30 20 20 16-14 44 24" fill="none" stroke="#7d8890" stroke-width="3" stroke-linejoin="round"/><circle cx="88" cy="22" r="8" fill="none" stroke="#7d8890" stroke-width="3"/></svg><b>Photo slot: plant on site</b><span>Excavator working, RBC signage if there is any</span></li></ul></div></section>
+<section id="contact" class="con"><div class="w"><div><h2>Talk to a director</h2><ul class="ppl" style="margin-top:20px"><li><span><b>Riley Nairn</b>Director. Quote and contract enquiries</span><a class="btn line" href="tel:0488052477">0488 052 477</a></li><li><span><b>Bailey Nairn</b>Director. Site and operations enquiries</span><a class="btn line" href="tel:0428726985">0428 726 985</a></li><li><span><b>Cooper Nairn</b>Director. General enquiries</span><a class="btn line" href="tel:0493287442">0493 287 442</a></li></ul><dl><dt>Email</dt><dd><a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a></dd><dt>Address</dt><dd>3 Alma Place, Thirlmere NSW 2572</dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/rbcplumbingcivil" rel="noopener">@rbcplumbingcivil</a></dd></dl></div>
+<form id="enquiry" novalidate><h2>Send an enquiry</h2><div class="half"><label for="fname">Full name</label><input id="fname" name="name" autocomplete="name" required></div><div class="half"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div><div class="half"><label for="service">Type of work</label><select id="service" name="service"></select></div><div class="half"><label for="company">Company or organisation</label><input id="company" name="company" autocomplete="organization"></div><div><label for="message">Project details</label><textarea id="message" name="message" placeholder="Location, scope, timing and any reference numbers"></textarea></div><p class="how">This opens your email app with the enquiry filled in, ready for you to send. If it doesn't open, email <a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a> or call Riley on <a href="tel:0488052477">0488 052 477</a>.</p><button class="btn" type="submit">Open email to send</button><p id="msg" role="status"></p></form></div></section>
+</main>
+<footer><div class="w"><a class="logo" href="#top"><img src="data:image/jpeg;base64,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" width="416" height="232" alt="RBC Plumbing & Civil, back to top"></a><div><b>RBC Plumbing &amp; Civil Pty Ltd</b><p>ABN 66 634 488 538</p><p data-show="licence" hidden>NSW licence <span class="blank">to be supplied</span></p><p>3 Alma Place, Thirlmere NSW 2572</p></div><div><b>Services</b><a href="#water">Water mains</a><a href="#sewer">Sewer mains</a><a href="#stormwater">Stormwater</a><a href="#civil">Civil infrastructure</a><a href="#pipe-laying">Pipe laying</a><a href="#excavation">Excavation and earthworks</a></div><div><b>Contact</b><a href="tel:0488052477">Riley Nairn 0488 052 477</a><a href="tel:0428726985">Bailey Nairn 0428 726 985</a><a href="tel:0493287442">Cooper Nairn 0493 287 442</a><a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a><a href="https://www.instagram.com/rbcplumbingcivil" rel="noopener">@rbcplumbingcivil</a></div><p class="end">© 2026 RBC Plumbing &amp; Civil Pty Ltd</p></div></footer>
 <script>
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((e, i) => {
-    if (e.isIntersecting) {
-      setTimeout(() => e.target.classList.add('visible'), i * 55);
-      observer.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-// Ticker
-const inner = document.getElementById('tickerInner');
-inner.innerHTML += inner.innerHTML;
-
-// Mobile menu
-function toggleMenu() {
-  const links = document.querySelector('.nav-links');
-  if (links.style.display === 'flex') {
-    links.style.display = 'none';
-  } else {
-    links.style.cssText = 'display:flex;flex-direction:column;position:fixed;top:72px;left:0;right:0;background:rgba(10,10,10,0.99);padding:20px;gap:0;border-bottom:1px solid rgba(42,180,232,0.15);z-index:99;';
-  }
+{
+// Optional wording, off by default.
+const SHOW_SYDNEY_WATER = false;
+const SW = { listed: 'Listed constructor, major works, Sydney Water', source: "From Sydney Water's public list of constructors for major works. Being listed is not an endorsement.", prefix: 'Sydney Water: ' };
+// SWITCHES: set to true to show. Put the licence number and the photos in the page first.
+const SHOW = { licence: false, photos: false };
+document.querySelectorAll('[data-show]').forEach(e => { e.hidden = !SHOW[e.dataset.show]; });
+document.querySelector('.creds ul').classList.toggle('four', SHOW.licence);
+const EMAIL = 'admin@rbccivil.com.au';
+const $ = id => document.getElementById(id), pre = SHOW_SYDNEY_WATER ? SW.prefix : '';
+if (SHOW_SYDNEY_WATER) document.querySelectorAll('[data-sw]').forEach(e => { e.textContent = SW[e.dataset.sw]; });
+['Select a service', pre + 'Water main works', pre + 'Sewer works', pre + 'Minor works', 'Stormwater infrastructure', 'Civil construction package', 'Pipe laying', 'Excavation and earthworks', 'Other'].forEach((t, i) => $('service').add(new Option(t, i ? t : '')));
+const nav = $('nav'), menu = $('menu'), set = o => { nav.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); menu.textContent = o ? 'Close' : 'Menu'; };
+menu.addEventListener('click', () => set(!nav.classList.contains('open')));
+nav.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); menu.focus(); } });
+$('enquiry').addEventListener('submit', e => { e.preventDefault(); const m = $('msg'), bad = !$('fname').value.trim() ? 'fname' : !$('email').value.trim() || !$('email').checkValidity() ? 'email' : '';
+  ['fname', 'email'].forEach(i => $(i).setAttribute('aria-invalid', i === bad)); m.className = bad ? 'bad' : '';
+  m.textContent = bad ? (bad === 'fname' ? 'Please add your name.' : 'Please add a valid email address.') : 'Your email app should now be open with the enquiry filled in. Press send there to finish.';
+  if (bad) return $(bad).focus();
+  const v = i => $(i).value.trim(), kind = v('service'), a = document.createElement('a');
+  const body = ['Name: ' + v('fname'), 'Phone: ' + (v('phone') || '-'), 'Email: ' + v('email'), 'Type of work: ' + (kind || '-'), 'Company: ' + (v('company') || '-'), '', 'Project details:', v('message') || '-'].join('\r\n');
+  a.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Website enquiry' + (kind ? ': ' + kind : '') + ' (' + v('fname') + ')') + '&body=' + encodeURIComponent(body.replace(/\r?\n/g, '\r\n'));
+  a.hidden = true; document.body.append(a); a.click(); a.remove(); });
 }
-document.querySelectorAll('.nav-links a').forEach(a => {
-  a.addEventListener('click', () => { if (window.innerWidth <= 960) document.querySelector('.nav-links').style.display = 'none'; });
-});
-
-// Enquiry form: opens the visitor's email app with the enquiry filled in, addressed to RBC.
-// Needs no form service or account, so it keeps working on any free host.
-const RBC_EMAIL = 'admin@rbccivil.com.au';
-document.getElementById('contactForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-  const form = e.target;
-  const msg = document.getElementById('formMsg');
-  const v = (id) => document.getElementById(id).value.trim();
-  const name = v('fname'), email = v('email');
-  if (!name || !email || !form.email.checkValidity()) {
-    msg.style.display = 'block';
-    msg.textContent = 'Please add your name and a valid email address.';
-    return;
-  }
-  const subject = 'Website enquiry' + (v('service') ? ': ' + v('service') : '') + ' (' + name + ')';
-  const body = [
-    'Name: ' + name,
-    'Phone: ' + (v('phone') || '-'),
-    'Email: ' + email,
-    'Type of work: ' + (v('service') || '-'),
-    'Company: ' + (v('company') || '-'),
-    '',
-    'Project details:',
-    v('message') || '-'
-  ].join('\n');
-  window.location.href = 'mailto:' + RBC_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  msg.style.display = 'block';
-  msg.innerHTML = 'Your email app should now open with the enquiry ready to send. If it doesn\'t, email <a href="mailto:' + RBC_EMAIL + '">' + RBC_EMAIL + '</a> or call Riley on <a href="tel:0488052477">0488 052 477</a>.';
-});
 </script>
-</body>
-</html>
+</body></html>
