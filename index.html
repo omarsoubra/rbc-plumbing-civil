@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RBC Plumbing & Civil | Sydney Water Contractor | Thirlmere NSW</title>
+<meta name="description" content="RBC Plumbing & Civil, approved Sydney Water contractor in Thirlmere NSW. Water, sewer, stormwater and civil infrastructure across Greater Sydney."/>
+<link rel="icon" href="logo.jpg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Barlow+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --black:  #0a0a0a;
+  --dark:   #111111;
+  --dark2:  #161616;
+  --dark3:  #1e1e1e;
+  --blue:   #2ab4e8;
+  --blue-d: #1890c0;
+  --white:  #f2f4f5;
+  --grey:   #7a8590;
+  --lgrey:  #b0bcc5;
+  --border: rgba(42,180,232,0.12);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--black); color: var(--white); font-family: 'Barlow', sans-serif; overflow-x: hidden; }
+
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s, transform 0.65s; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+.section-label { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+.section-label::before { content: ''; width: 24px; height: 2px; background: var(--blue); flex-shrink: 0; }
+.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(38px, 4.5vw, 64px); letter-spacing: 2px; line-height: 1.02; }
+.section-sub { font-size: 16px; font-weight: 300; line-height: 1.8; color: var(--lgrey); max-width: 580px; margin-top: 16px; }
+.btn-primary { display: inline-block; background: var(--blue); color: var(--black); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; padding: 16px 36px; text-decoration: none; border: none; cursor: pointer; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); position: relative; overflow: hidden; }
+.btn-primary::after { content: ''; position: absolute; inset: 0; background: rgba(255,255,255,0.12); transform: translateX(-100%) skewX(-15deg); transition: transform 0.4s; }
+.btn-primary:hover::after { transform: translateX(200%) skewX(-15deg); }
+.btn-primary:hover { background: #3ec8ff; transform: translateY(-2px); box-shadow: 0 10px 32px rgba(42,180,232,0.35); }
+.btn-ghost { display: inline-block; border: 1.5px solid rgba(42,180,232,0.4); color: var(--blue); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 14px 32px; text-decoration: none; cursor: pointer; background: transparent; transition: all 0.2s; }
+.btn-ghost:hover { background: rgba(42,180,232,0.08); border-color: var(--blue); transform: translateY(-2px); }
+
+/* TOP BAR */
+.top-bar { background: var(--blue); padding: 9px 40px; display: flex; align-items: center; justify-content: space-between; font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: var(--black); flex-wrap: wrap; gap: 8px; }
+.top-bar a { color: var(--black); text-decoration: none; }
+.top-bar-left { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+.top-bar-item { display: flex; align-items: center; gap: 7px; }
+.top-bar-item svg { width: 14px; height: 14px; stroke: var(--black); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+/* NAV */
+nav { position: sticky; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; height: 72px; background: rgba(10,10,10,0.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+.nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.nav-logo-circle { width: 44px; height: 44px; border-radius: 50%; background: var(--black); border: 2px solid var(--blue); display: flex; align-items: center; justify-content: center; overflow: hidden; flex-shrink: 0; }
+.nav-logo-circle svg { width: 44px; height: 44px; display: block; }
+.nav-brand { font-family: 'Bebas Neue', sans-serif; font-size: 20px; letter-spacing: 2px; color: var(--white); line-height: 1.1; }
+.nav-brand span { color: var(--blue); }
+.nav-brand small { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 3px; color: var(--grey); }
+.nav-links { display: flex; gap: 0; list-style: none; }
+.nav-links > li { position: relative; }
+.nav-links > li > a { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--lgrey); text-decoration: none; padding: 0 16px; height: 72px; display: flex; align-items: center; gap: 5px; transition: color 0.2s, background 0.2s; border-bottom: 2px solid transparent; }
+.nav-links > li > a:hover, .nav-links > li:hover > a { color: var(--blue); border-bottom-color: var(--blue); background: rgba(42,180,232,0.04); }
+.chevron { width: 10px; height: 10px; stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.2s; }
+.nav-links > li:hover > a .chevron { transform: rotate(180deg); }
+.dropdown { position: absolute; top: 100%; left: 0; background: var(--dark2); border: 1px solid var(--border); border-top: 2px solid var(--blue); min-width: 240px; padding: 8px 0; opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity 0.2s, transform 0.2s; z-index: 200; }
+.nav-links > li:hover .dropdown { opacity: 1; pointer-events: all; transform: translateY(0); }
+.dropdown a { display: block; padding: 10px 20px; font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 400; color: var(--lgrey); text-decoration: none; border-left: 2px solid transparent; transition: color 0.15s, border-color 0.15s, background 0.15s, padding 0.15s; }
+.dropdown a:hover { color: var(--blue); border-left-color: var(--blue); background: rgba(42,180,232,0.05); padding-left: 26px; }
+.nav-cta { background: var(--blue); color: var(--black) !important; padding: 11px 20px !important; height: auto !important; font-weight: 800 !important; border-bottom: none !important; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px)); transition: background 0.2s !important; }
+.nav-cta:hover { background: #3ec8ff !important; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--white); }
+
+/* HERO */
+#hero { position: relative; min-height: 92vh; display: flex; align-items: center; padding: 80px 80px 100px; overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; background: #050708; }
+.hero-split { position: absolute; inset: 0; background: linear-gradient(118deg, #050708 0%, #050708 50%, #071520 50%, #0b1f30 100%); }
+.hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(42,180,232,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(42,180,232,0.04) 1px, transparent 1px); background-size: 80px 80px; mask-image: linear-gradient(to right, transparent 0%, black 25%, black 75%, transparent 100%); }
+.hero-slice { position: absolute; top: 0; bottom: 0; left: 48%; width: 5px; background: var(--blue); transform: skewX(-8deg); box-shadow: 0 0 50px rgba(42,180,232,0.5), 0 0 100px rgba(42,180,232,0.15); }
+.hero-slice2 { position: absolute; top: 0; bottom: 0; left: 49.2%; width: 1.5px; background: rgba(42,180,232,0.25); transform: skewX(-8deg); }
+.hero-glow { position: absolute; top: -10%; right: -5%; width: 55%; height: 80%; background: radial-gradient(ellipse, rgba(42,180,232,0.08) 0%, transparent 65%); pointer-events: none; }
+.hero-content { position: relative; z-index: 2; max-width: 680px; }
+.hero-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(42,180,232,0.1); border: 1px solid rgba(42,180,232,0.35); padding: 8px 16px; margin-bottom: 32px; font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px)); animation: fadeUp 0.7s ease both; }
+.badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); animation: blink 1.6s infinite; flex-shrink: 0; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+.hero-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(62px, 9vw, 136px); line-height: 0.88; letter-spacing: 3px; animation: fadeUp 0.7s 0.1s ease both; }
+.t-rbc { display: block; color: var(--white); }
+.t-plumbing { display: block; color: var(--blue); text-shadow: 0 0 70px rgba(42,180,232,0.4); }
+.t-civil { display: block; color: transparent; -webkit-text-stroke: 2px rgba(255,255,255,0.2); font-size: clamp(44px, 6.5vw, 96px); }
+.hero-divider { width: 72px; height: 3px; background: linear-gradient(90deg, var(--blue), transparent); margin: 26px 0; animation: fadeUp 0.7s 0.15s ease both; }
+.hero-sub { font-size: 16px; font-weight: 300; line-height: 1.85; color: rgba(180,195,210,0.85); max-width: 460px; margin-bottom: 40px; border-left: 2px solid rgba(42,180,232,0.4); padding-left: 18px; animation: fadeUp 0.7s 0.2s ease both; }
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; animation: fadeUp 0.7s 0.3s ease both; }
+.hero-stats { position: absolute; bottom: 0; right: 0; z-index: 2; display: flex; animation: fadeUp 0.7s 0.4s ease both; }
+.stat { padding: 28px 40px; text-align: center; border-left: 1px solid var(--border); border-top: 1px solid var(--border); background: rgba(5,7,8,0.75); backdrop-filter: blur(8px); }
+.stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; color: var(--blue); text-shadow: 0 0 24px rgba(42,180,232,0.35); }
+.stat-label { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--grey); margin-top: 5px; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+
+/* SW BAND */
+.sw-band { background: var(--dark2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 32px 80px; display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.sw-badge { display: flex; align-items: center; gap: 18px; }
+.sw-logo { width: 52px; height: 52px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.sw-logo svg { width: 26px; height: 26px; stroke: var(--black); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sw-text h3 { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 2px; }
+.sw-text p { font-size: 13px; color: var(--grey); margin-top: 2px; }
+.sw-divider { width: 1px; height: 48px; background: var(--border); flex-shrink: 0; }
+.sw-stats { display: flex; gap: 36px; }
+.sw-stat { text-align: center; }
+.sw-stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 32px; color: var(--blue); line-height: 1; }
+.sw-stat-label { font-size: 11px; color: var(--grey); letter-spacing: 1px; margin-top: 3px; }
+
+/* TICKER */
+.ticker { background: var(--blue); padding: 14px 0; overflow: hidden; white-space: nowrap; }
+.ticker-inner { display: inline-flex; animation: ticker 30s linear infinite; }
+.ticker-item { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 4px; color: var(--black); padding: 0 32px; display: flex; align-items: center; gap: 14px; }
+.ticker-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(0,0,0,0.3); flex-shrink: 0; }
+@keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* SECTIONS */
+section { padding: 96px 80px; }
+
+/* SERVICES */
+#services { background: var(--dark); }
+.services-intro { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 56px; flex-wrap: wrap; gap: 24px; }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+.svc-card { background: var(--dark2); padding: 40px 30px 36px; border-top: 3px solid rgba(42,180,232,0.1); transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; position: relative; overflow: hidden; cursor: default; }
+.svc-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 0; background: linear-gradient(to top, rgba(42,180,232,0.07), transparent); transition: height 0.4s; }
+.svc-card:hover::after { height: 100%; }
+.svc-card:hover { border-top-color: var(--blue); transform: translateY(-5px); box-shadow: 0 18px 50px rgba(0,0,0,0.5); }
+.svc-icon { width: 44px; height: 44px; margin-bottom: 20px; }
+.svc-icon svg { width: 38px; height: 38px; stroke: var(--blue); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; transition: opacity 0.3s; }
+.svc-card:hover .svc-icon svg { opacity: 1; }
+.svc-num { font-family: 'Bebas Neue', sans-serif; font-size: 50px; color: rgba(42,180,232,0.1); line-height: 1; margin-bottom: 14px; transition: color 0.3s; }
+.svc-card:hover .svc-num { color: rgba(42,180,232,0.22); }
+.svc-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
+.svc-card:hover h3 { color: var(--blue); }
+.svc-card p { font-size: 13px; color: var(--grey); line-height: 1.75; margin-bottom: 18px; }
+.svc-list { list-style: none; }
+.svc-list li { font-size: 13px; color: var(--lgrey); padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 9px; }
+.svc-list li::before { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--blue); flex-shrink: 0; }
+
+/* SYDNEY WATER */
+#sydney-water { background: var(--black); position: relative; overflow: hidden; }
+#sydney-water::before { content: 'SYDNEY WATER'; position: absolute; bottom: -20px; right: -20px; font-family: 'Bebas Neue', sans-serif; font-size: clamp(60px, 12vw, 180px); color: rgba(42,180,232,0.025); letter-spacing: 10px; white-space: nowrap; pointer-events: none; }
+.sw-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 52px; align-items: start; }
+.sw-content p { font-size: 15px; font-weight: 300; line-height: 1.85; color: var(--lgrey); margin-bottom: 16px; }
+.sw-content strong { color: var(--white); font-weight: 600; }
+.sw-works { margin-top: 32px; }
+.sw-works h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
+.sw-work-item { display: flex; align-items: flex-start; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.sw-work-item:last-child { border-bottom: none; }
+.sw-work-icon { width: 34px; height: 34px; flex-shrink: 0; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
+.sw-work-icon svg { width: 17px; height: 17px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sw-work-text h5 { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 3px; }
+.sw-work-text p { font-size: 13px; color: var(--grey); line-height: 1.5; }
+.sw-credentials { background: var(--dark2); border: 1px solid var(--border); border-top: 3px solid var(--blue); padding: 32px; }
+.sw-credentials h4 { font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: 2px; margin-bottom: 22px; }
+.cred-item { display: flex; align-items: center; gap: 13px; padding: 13px 0; border-bottom: 1px solid var(--border); }
+.cred-item:last-of-type { border-bottom: none; }
+.cred-check { width: 26px; height: 26px; border-radius: 50%; background: rgba(42,180,232,0.12); border: 1px solid rgba(42,180,232,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.cred-check svg { width: 13px; height: 13px; stroke: var(--blue); fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.cred-text { font-size: 14px; color: var(--lgrey); }
+.cred-text strong { color: var(--white); font-weight: 600; }
+
+/* CONTRACTED */
+#contracted { background: var(--dark); }
+.contracted-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 52px; }
+.cw-card { background: var(--dark2); padding: 32px 26px; border-left: 3px solid rgba(42,180,232,0.08); transition: border-color 0.3s, background 0.3s; }
+.cw-card:hover { border-left-color: var(--blue); background: rgba(42,180,232,0.04); }
+.cw-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 18px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; transition: color 0.3s; }
+.cw-card:hover h3 { color: var(--blue); }
+.cw-card p { font-size: 13px; color: var(--grey); line-height: 1.7; }
+
+/* PROJECTS */
+#projects { background: var(--black); }
+.projects-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 0; flex-wrap: wrap; gap: 24px; }
+
+/* REVIEWS */
+#reviews { background: var(--dark); }
+.rating-bar { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 26px 30px; background: var(--dark2); border: 1px solid var(--border); border-left: 4px solid var(--blue); margin-bottom: 4px; }
+.rating-big { font-family: 'Bebas Neue', sans-serif; font-size: 68px; line-height: 1; color: var(--blue); flex-shrink: 0; }
+.rating-info h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+.rating-info p { font-size: 13px; color: var(--grey); }
+.g-badge { margin-left: auto; display: flex; align-items: center; gap: 9px; font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1px; color: var(--grey); }
+.g-circle { width: 32px; height: 32px; border-radius: 50%; background: var(--dark); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; color: var(--blue); }
+.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
+.review-card { background: var(--dark2); padding: 30px 26px; border-bottom: 3px solid transparent; transition: border-color 0.3s; }
+.review-card:hover { border-bottom-color: var(--blue); }
+.stars { font-size: 15px; letter-spacing: 2px; margin-bottom: 16px; }
+.review-text { font-size: 14px; line-height: 1.8; color: var(--lgrey); font-style: italic; font-weight: 300; margin-bottom: 22px; }
+.review-author { display: flex; align-items: center; gap: 11px; }
+.author-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--black); flex-shrink: 0; }
+.author-name { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.author-meta { font-size: 12px; color: var(--grey); margin-top: 2px; }
+
+/* CONTACT */
+#contact { background: var(--black); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 52px; }
+.contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 26px; }
+.contact-icon { width: 48px; height: 48px; flex-shrink: 0; border: 1.5px solid rgba(42,180,232,0.35); display: flex; align-items: center; justify-content: center; }
+.contact-icon svg { width: 19px; height: 19px; stroke: var(--blue); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.contact-detail h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--grey); margin-bottom: 5px; }
+.contact-detail a, .contact-detail p { font-size: 16px; font-weight: 500; color: var(--white); text-decoration: none; display: block; line-height: 1.5; transition: color 0.2s; }
+.contact-detail a:hover { color: var(--blue); }
+.contact-detail .sub { font-size: 12px; color: var(--grey); font-weight: 300; margin-top: 2px; }
+.contact-form { display: flex; flex-direction: column; gap: 13px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--grey); }
+.form-group input, .form-group textarea, .form-group select { background: var(--dark2); border: 1px solid rgba(255,255,255,0.07); color: var(--white); padding: 12px 14px; font-family: 'Barlow', sans-serif; font-size: 16px; outline: none; transition: border-color 0.2s; -webkit-appearance: none; border-radius: 0; }
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--blue); }
+.form-group textarea { resize: vertical; min-height: 108px; }
+.form-group select option { background: var(--dark2); }
+.form-submit { background: var(--blue); color: var(--black); font-family: 'Barlow Condensed', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; padding: 16px 34px; border: none; cursor: pointer; transition: background 0.2s, transform 0.15s; align-self: flex-start; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
+.form-submit:hover { background: #3ec8ff; transform: translateY(-2px); }
+.form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.form-msg { display: none; background: rgba(42,180,232,0.08); border: 1px solid rgba(42,180,232,0.3); color: #2ab4e8; padding: 13px 16px; margin-top: 14px; font-family: 'Barlow Condensed', sans-serif; font-size: 14px; letter-spacing: 1px; line-height: 1.5; }
+.form-msg a { color: var(--white); }
+
+/* FOOTER */
+footer { background: var(--dark2); border-top: 1px solid var(--border); padding: 44px 80px; }
+.footer-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 48px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+.footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 3px; }
+.footer-brand span { color: var(--blue); }
+.footer-brand p { font-family: 'Barlow', sans-serif; font-size: 13px; font-weight: 300; color: var(--grey); letter-spacing: 0; margin-top: 8px; max-width: 240px; line-height: 1.6; }
+.footer-cols { display: flex; gap: 52px; flex-wrap: wrap; }
+.footer-col h5 { font-family: 'Barlow Condensed', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); margin-bottom: 14px; }
+.footer-col a { display: block; font-size: 13px; color: var(--grey); text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
+.footer-col a:hover { color: var(--white); }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.footer-copy { font-size: 12px; color: var(--grey); }
+.footer-sw { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; color: var(--blue); }
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .top-bar { padding: 8px 20px; font-size: 12px; }
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  section { padding: 60px 20px; }
+  .sw-band { padding: 24px 20px; }
+  #hero { padding: 60px 20px 120px; }
+  .hero-slice, .hero-slice2 { display: none; }
+  .hero-stats { position: absolute; bottom: 0; left: 0; right: 0; }
+  .hero-stats .stat { flex: 1; padding: 16px 10px; }
+  .stat-num { font-size: 34px; }
+  .services-grid, .contracted-grid, .reviews-grid { grid-template-columns: 1fr; }
+  .sw-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+  .projects-header, .services-intro { flex-direction: column; align-items: flex-start; }
+  .form-row { grid-template-columns: 1fr; }
+  footer { padding: 32px 20px; }
+  .footer-top { flex-direction: column; }
+  .rating-bar { flex-direction: column; align-items: flex-start; }
+  .g-badge { margin-left: 0; }
+  .sw-stats { flex-wrap: wrap; gap: 16px; }
+  .sw-divider { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="top-bar-left">
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+      <a href="tel:0488052477">Riley — 0488 052 477</a>
+    </div>
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+      <a href="tel:0428726985">Bailey — 0428 726 985</a>
+    </div>
+    <div class="top-bar-item">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+      <a href="tel:0493287442">Cooper — 0493 287 442</a>
+    </div>
+  </div>
+  <div class="top-bar-item">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    Open 24 Hours &nbsp;·&nbsp; Thirlmere NSW 2572
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-circle" style="background:white;padding:3px;">
+      <img src="logo.jpg" alt="RBC Plumbing & Civil" style="width:38px;height:38px;object-fit:contain;border-radius:50%;display:block;"/>
+    </div>
+    <div class="nav-brand">
+      RBC <span>PLUMBING</span> & CIVIL
+      <small>Sydney Water Contractor</small>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li>
+      <a href="#services">Services <svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></a>
+      <div class="dropdown">
+        <a href="#services">Water Infrastructure</a>
+        <a href="#services">Sewer Works</a>
+        <a href="#services">Stormwater</a>
+        <a href="#services">Civil Infrastructure</a>
+        <a href="#services">Pipe Laying</a>
+        <a href="#services">Excavation & Earthworks</a>
+      </div>
+    </li>
+    <li><a href="#sydney-water">Sydney Water</a></li>
+    <li><a href="#contracted">Contracted Works</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-split"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-slice"></div>
+  <div class="hero-slice2"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      Approved Sydney Water Contractor · Thirlmere, NSW
+    </div>
+    <h1 class="hero-title">
+      <span class="t-rbc">RBC</span>
+      <span class="t-plumbing">PLUMBING</span>
+      <span class="t-civil">& CIVIL</span>
+    </h1>
+    <div class="hero-divider"></div>
+    <p class="hero-sub">Water and sewer infrastructure, stormwater, civil construction — contracted works delivered at scale across Greater Sydney.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Get a Quote</a>
+      <a href="#sydney-water" class="btn-ghost">Sydney Water Works</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">4.5★</div>
+      <div class="stat-label">Google Rating</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">SW</div>
+      <div class="stat-label">Approved Contractor</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">24/7</div>
+      <div class="stat-label">Available</div>
+    </div>
+  </div>
+</section>
+
+<!-- SW CREDENTIAL BAND -->
+<div class="sw-band reveal">
+  <div class="sw-badge">
+    <div class="sw-logo">
+      <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+    </div>
+    <div class="sw-text">
+      <h3>Approved Sydney Water Contractor</h3>
+      <p>Licensed to undertake water and sewer infrastructure works on behalf of Sydney Water</p>
+    </div>
+  </div>
+  <div class="sw-divider"></div>
+  <div class="sw-stats">
+    <div class="sw-stat"><div class="sw-stat-num">W+S</div><div class="sw-stat-label">Water & Sewer Licensed</div></div>
+    <div class="sw-stat"><div class="sw-stat-num">NSW</div><div class="sw-stat-label">Greater Sydney</div></div>
+    <div class="sw-stat"><div class="sw-stat-num">24/7</div><div class="sw-stat-label">Response</div></div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner" id="tickerInner">
+    <span class="ticker-item">Water Infrastructure <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Sewer Mains <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Sydney Water Contractor <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Stormwater <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Civil Construction <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Pipe Laying <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Contracted Works <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Thirlmere NSW <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Water Infrastructure <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Sewer Mains <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Sydney Water Contractor <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Stormwater <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Civil Construction <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Pipe Laying <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Contracted Works <span class="ticker-dot"></span></span>
+    <span class="ticker-item">Thirlmere NSW <span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-intro">
+    <div>
+      <div class="section-label reveal">What We Do</div>
+      <h2 class="section-title reveal">Infrastructure Services</h2>
+      <p class="section-sub reveal">Contracted water, sewer, stormwater and civil works delivered across Greater Sydney by an approved, experienced team.</p>
+    </div>
+    <a href="#contact" class="btn-ghost reveal">Request a Quote</a>
+  </div>
+  <div class="services-grid reveal">
+    <div class="svc-card">
+      <div class="svc-num">01</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></div>
+      <h3>Water Infrastructure</h3>
+      <p>Construction, alteration and renewal of water main pipelines for public and private projects.</p>
+      <ul class="svc-list">
+        <li>New water pipeline construction</li>
+        <li>Water main alterations & deviations</li>
+        <li>Renewals and upgrades</li>
+        <li>Service connections & drillings</li>
+        <li>Main to meter piping</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">02</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 22V8"/><path d="m5 12-3 3 3 3"/><path d="m19 12 3 3-3 3"/><path d="M2 15h20"/><path d="M12 8a4 4 0 0 0-4-4H4"/><path d="M12 8a4 4 0 0 1 4-4h4"/></svg></div>
+      <h3>Sewer Works</h3>
+      <p>Full sewer infrastructure from new main construction through to maintenance holes and concrete encasements.</p>
+      <ul class="svc-list">
+        <li>New wastewater main construction</li>
+        <li>Alterations, deviations & renewals</li>
+        <li>Maintenance holes & shafts</li>
+        <li>Junction cut-ins & property connections</li>
+        <li>Concrete sewer encasements</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">03</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M2 22h20"/><path d="M6.87 2h10.26l1.5 5H5.37l1.5-5Z"/><path d="M12 7v8"/><path d="M8 22V11a4 4 0 0 1 8 0v11"/></svg></div>
+      <h3>Stormwater</h3>
+      <p>Design and construction of stormwater drainage systems and easements for residential, commercial and civil projects.</p>
+      <ul class="svc-list">
+        <li>Stormwater main construction</li>
+        <li>Upgrades, deviations & renewals</li>
+        <li>In-situ, junction and kerb inlet pits</li>
+        <li>Easement works</li>
+        <li>Connection to existing systems</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">04</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+      <h3>Civil Infrastructure</h3>
+      <p>Large-scale civil works and contracted packages across South-West and Greater Sydney.</p>
+      <ul class="svc-list">
+        <li>Civil contract packages</li>
+        <li>Bulk earthworks & site prep</li>
+        <li>Road-related drainage</li>
+        <li>Subdivision infrastructure</li>
+        <li>Trench excavation at scale</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">05</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+      <h3>Pipe Laying</h3>
+      <p>Specialist large diameter pipe laying for water, sewer and stormwater mains.</p>
+      <ul class="svc-list">
+        <li>Large diameter concrete pipe</li>
+        <li>PVC pressure & gravity mains</li>
+        <li>HDPE pipe installation</li>
+        <li>Ductile iron mains</li>
+        <li>Trenchless & open cut methods</li>
+      </ul>
+    </div>
+    <div class="svc-card">
+      <div class="svc-num">06</div>
+      <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+      <h3>Excavation & Earthworks</h3>
+      <p>Modern excavator fleet for bulk earthworks, trenching and site preparation on contracted projects.</p>
+      <ul class="svc-list">
+        <li>Bulk excavation</li>
+        <li>Trench shoring & safety systems</li>
+        <li>Machine hire with operator</li>
+        <li>Rock breaking & removal</li>
+        <li>Site reinstatement & restoration</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SYDNEY WATER -->
+<section id="sydney-water">
+  <div class="section-label reveal">Approved Contractor</div>
+  <h2 class="section-title reveal">Sydney Water Works</h2>
+  <div class="sw-grid">
+    <div class="sw-content reveal">
+      <p>RBC Plumbing & Civil is an <strong>approved Sydney Water contractor</strong>, licensed to carry out water and sewer infrastructure works on behalf of Sydney Water across Greater Sydney.</p>
+      <p>Our contractor approval means we operate within Sydney Water's strict quality, safety and compliance framework — giving developers, builders and water servicing coordinators confidence that works will be certified and compliant from day one.</p>
+      <p>From <strong>minor works</strong> through to full main construction, alterations and upgrades — our team has the licensing, equipment and experience to deliver to Sydney Water specification.</p>
+      <div class="sw-works">
+        <h4>Sydney Water Scope of Works</h4>
+        <div class="sw-work-item">
+          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></div>
+          <div class="sw-work-text">
+            <h5>Water Main Works</h5>
+            <p>New construction, alterations, deviations, renewals and upgrades to Sydney Water's water main network.</p>
+          </div>
+        </div>
+        <div class="sw-work-item">
+          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><path d="M12 22V8"/><path d="M5 12l-3 3 3 3"/><path d="M19 12l3 3-3 3"/><path d="M2 15h20"/></svg></div>
+          <div class="sw-work-text">
+            <h5>Sewer Infrastructure</h5>
+            <p>New sewer mains, maintenance holes, junction connections and encasements to Sydney Water specification.</p>
+          </div>
+        </div>
+        <div class="sw-work-item">
+          <div class="sw-work-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <div class="sw-work-text">
+            <h5>Minor Works</h5>
+            <p>Sydney Water minor works packages including service connections, repairs and small-scale infrastructure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sw-credentials reveal">
+      <h4>Contractor Credentials</h4>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>Sydney Water Approved Contractor</strong> — Licensed for water and sewer works</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>NSW Licensed Plumbers</strong> — Full drainage, water and gas licensing</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>WHS Compliant</strong> — Site-specific safety management plans on every job</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>Fully Insured</strong> — Public liability and contractor's all-risk cover</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>Modern Plant & Equipment</strong> — Owned fleet of excavators and specialist gear</div>
+      </div>
+      <div class="cred-item">
+        <div class="cred-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="cred-text"><strong>24/7 Availability</strong> — Emergency and after-hours response capability</div>
+      </div>
+      <div style="margin-top:26px;">
+        <a href="#contact" class="btn-primary">Enquire About Sydney Water Works</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTRACTED WORKS -->
+<section id="contracted">
+  <div class="section-label reveal">Who We Work With</div>
+  <h2 class="section-title reveal">Contracted Works</h2>
+  <p class="section-sub reveal">RBC's work is predominantly contracted infrastructure — working directly with developers, head contractors, councils and Sydney Water on ongoing and project-based packages.</p>
+  <div class="contracted-grid reveal">
+    <div class="cw-card">
+      <h3>Developers & Subdivisions</h3>
+      <p>End-to-end water, sewer and stormwater infrastructure for residential and commercial subdivision developments — from design coordination through to Sydney Water connection and certification.</p>
+    </div>
+    <div class="cw-card">
+      <h3>Head Contractors</h3>
+      <p>Reliable civil subcontract packages for tier 1 and tier 2 head contractors. We operate to programme, maintain compliance documentation and communicate clearly with site management teams.</p>
+    </div>
+    <div class="cw-card">
+      <h3>Sydney Water Direct</h3>
+      <p>Contracted minor works and infrastructure packages directly for Sydney Water — water main renewals, sewer upgrades, service connections and emergency response works.</p>
+    </div>
+    <div class="cw-card">
+      <h3>Councils & Local Government</h3>
+      <p>Stormwater upgrades, drainage infrastructure and civil works for local councils across South-West and Greater Sydney, delivered in compliance with council and regulatory standards.</p>
+    </div>
+    <div class="cw-card">
+      <h3>Water Servicing Coordinators</h3>
+      <p>Supporting WSCs through the full construction process — from approved plans to certified, compliant works ready for Sydney Water connection.</p>
+    </div>
+    <div class="cw-card">
+      <h3>Commercial Builders</h3>
+      <p>Water, sewer and drainage services for commercial new-builds and fitouts — experienced in coordinating with structural and building teams on time-critical construction programmes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="projects-header">
+    <div>
+      <div class="section-label reveal">Our Work</div>
+      <h2 class="section-title reveal">Projects & Site Footage</h2>
+      <p class="section-sub reveal">See our latest water, sewer and civil projects, with footage straight from site, on our Instagram.</p>
+    </div>
+    <a href="https://www.instagram.com/rbcplumbingcivil" target="_blank" rel="noopener" class="btn-ghost reveal">View Instagram</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-label reveal">Reputation</div>
+  <h2 class="section-title reveal">Client Reviews</h2>
+  <div class="rating-bar reveal">
+    <div class="rating-big">4.5</div>
+    <div class="rating-info">
+      <h4>Google Rating</h4>
+      <p>★★★★½ — Based on Google Reviews · RBC Plumbing, Thirlmere NSW</p>
+    </div>
+    <div class="g-badge"><div class="g-circle">G</div> Google Reviews</div>
+  </div>
+  <div class="reviews-grid reveal">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Riley came, quoted the job and walked the client through the entire process. Very impressed with the team — quality work and honest rates."</p>
+      <div class="review-author">
+        <div class="author-avatar">A</div>
+        <div><div class="author-name">ALO Concrete Cutting</div><div class="author-meta">Google Review · Verified</div></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Great service, prompt and fair pricing. Couldn't fault the work or the team. Would recommend RBC to anyone looking for reliable tradespeople."</p>
+      <div class="review-author">
+        <div class="author-avatar">E</div>
+        <div><div class="author-name">Eric Tsingos</div><div class="author-meta">Google Review · Verified</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label reveal">Get in Touch</div>
+  <h2 class="section-title reveal">Contact & Enquiries</h2>
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
+        <div class="contact-detail"><h4>Riley Nairn — Director</h4><a href="tel:0488052477">0488 052 477</a><div class="sub">Quote & Contract Enquiries</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
+        <div class="contact-detail"><h4>Bailey Nairn — Director</h4><a href="tel:0428726985">0428 726 985</a><div class="sub">Site & Operations Enquiries</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></div>
+        <div class="contact-detail"><h4>Cooper Nairn — Director</h4><a href="tel:0493287442">0493 287 442</a><div class="sub">General Enquiries</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="contact-detail"><h4>Email</h4><a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="contact-detail"><h4>Address</h4><p>3 Alma Place, Thirlmere NSW 2572</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+        <div class="contact-detail"><h4>Instagram</h4><a href="https://instagram.com/rbcplumbingcivil" target="_blank" rel="noopener">@rbcplumbingcivil</a></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <form class="contact-form" id="contactForm" name="enquiry" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label for="fname">Full Name</label><input type="text" id="fname" name="name" placeholder="John Smith" required/></div>
+          <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX"/></div>
+        </div>
+        <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="hello@yourcompany.com.au" required/></div>
+        <div class="form-group">
+          <label for="service">Type of Work</label>
+          <select id="service" name="service">
+            <option value="">Select a service…</option>
+            <option>Sydney Water — Water Main Works</option>
+            <option>Sydney Water — Sewer Works</option>
+            <option>Sydney Water — Minor Works</option>
+            <option>Stormwater Infrastructure</option>
+            <option>Civil Construction Package</option>
+            <option>Pipe Laying</option>
+            <option>Excavation & Earthworks</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="company">Company / Organisation</label><input type="text" id="company" name="company" placeholder="Builder, Developer, Council, WSC…"/></div>
+        <div class="form-group"><label for="message">Project Details</label><textarea id="message" name="message" placeholder="Location, scope of works, timeline, any Sydney Water reference numbers…"></textarea></div>
+        <button type="submit" class="form-submit" id="submitBtn">Send Enquiry</button>
+        <div id="formMsg" class="form-msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      RBC <span>PLUMBING</span> & CIVIL
+      <p>Approved Sydney Water Contractor. Water, sewer, stormwater and civil infrastructure across Greater Sydney.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#services">Water Infrastructure</a>
+        <a href="#services">Sewer Works</a>
+        <a href="#services">Stormwater</a>
+        <a href="#services">Civil Infrastructure</a>
+        <a href="#services">Pipe Laying</a>
+        <a href="#services">Excavation</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#sydney-water">Sydney Water Works</a>
+        <a href="#contracted">Contracted Works</a>
+        <a href="#projects">Projects</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="tel:0488052477">Riley Nairn — 0488 052 477</a>
+        <a href="tel:0428726985">Bailey Nairn — 0428 726 985</a>
+        <a href="tel:0493287442">Cooper Nairn — 0493 287 442</a>
+        <a href="mailto:admin@rbccivil.com.au">admin@rbccivil.com.au</a>
+        <a href="https://instagram.com/rbcplumbingcivil" target="_blank" rel="noopener">@rbcplumbingcivil</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 RBC Plumbing & Civil Pty Ltd · Thirlmere NSW 2572 · All rights reserved</div>
+    <div class="footer-sw">Approved Sydney Water Contractor</div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 55);
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Ticker
+const inner = document.getElementById('tickerInner');
+inner.innerHTML += inner.innerHTML;
+
+// Mobile menu
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  if (links.style.display === 'flex') {
+    links.style.display = 'none';
+  } else {
+    links.style.cssText = 'display:flex;flex-direction:column;position:fixed;top:72px;left:0;right:0;background:rgba(10,10,10,0.99);padding:20px;gap:0;border-bottom:1px solid rgba(42,180,232,0.15);z-index:99;';
+  }
+}
+document.querySelectorAll('.nav-links a').forEach(a => {
+  a.addEventListener('click', () => { if (window.innerWidth <= 960) document.querySelector('.nav-links').style.display = 'none'; });
+});
+
+// Enquiry form: opens the visitor's email app with the enquiry filled in, addressed to RBC.
+// Needs no form service or account, so it keeps working on any free host.
+const RBC_EMAIL = 'admin@rbccivil.com.au';
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const form = e.target;
+  const msg = document.getElementById('formMsg');
+  const v = (id) => document.getElementById(id).value.trim();
+  const name = v('fname'), email = v('email');
+  if (!name || !email || !form.email.checkValidity()) {
+    msg.style.display = 'block';
+    msg.textContent = 'Please add your name and a valid email address.';
+    return;
+  }
+  const subject = 'Website enquiry' + (v('service') ? ': ' + v('service') : '') + ' (' + name + ')';
+  const body = [
+    'Name: ' + name,
+    'Phone: ' + (v('phone') || '-'),
+    'Email: ' + email,
+    'Type of work: ' + (v('service') || '-'),
+    'Company: ' + (v('company') || '-'),
+    '',
+    'Project details:',
+    v('message') || '-'
+  ].join('\n');
+  window.location.href = 'mailto:' + RBC_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  msg.style.display = 'block';
+  msg.innerHTML = 'Your email app should now open with the enquiry ready to send. If it doesn\'t, email <a href="mailto:' + RBC_EMAIL + '">' + RBC_EMAIL + '</a> or call Riley on <a href="tel:0488052477">0488 052 477</a>.';
+});
+</script>
+</body>
+</html>
