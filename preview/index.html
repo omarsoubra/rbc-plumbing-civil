@@ -88,6 +88,9 @@ footer{background:#12242d;color:#fff;margin:0 calc(-1*var(--g));padding:44px var
  #capability .t{width:auto;right:26px;top:82px}.dn{top:43%;font-size:29vw}.works{bottom:calc(var(--dock) + 142px);max-width:none;flex-direction:column;right:22px}.works li{font-size:17px}.works+p{right:22px;left:var(--g);width:auto;bottom:calc(var(--dock) + 78px);font-size:14px;line-height:1.35}#dn{bottom:calc(var(--dock) + 10px)}
  .who{top:88px}#clients .intro{bottom:calc(var(--dock) + 20px)}.ppl a{grid-template-columns:minmax(0,1fr)}.ppl i{grid-row:auto;font-size:13.2vw;margin-top:8px}.ppl span{grid-row:auto}
  form div,form .q,form .how,form .send{grid-column:1/-1}form .send{justify-self:stretch}.where{flex-direction:column;gap:0}footer{flex-direction:column}footer p:last-child{margin-left:0}}
+/* phones with less height: keep the size number clear of the list */
+@media(max-width:820px) and (max-height:800px){.dn{top:auto;bottom:calc(var(--dock) + 328px);transform:none;font-size:min(29vw,19svh)}}
+@media(max-width:820px) and (max-height:620px){.dn{bottom:calc(var(--dock) + 272px);font-size:min(29vw,13svh)}.works{gap:0}.works li{font-size:15px;line-height:1.25}}
 @media(max-height:560px) and (min-width:560px){.job li{padding:1px 0}.copy p{font-size:16px}}
 </style></head><body id="body">
 <a class="skip" href="#enquiry">Skip to the enquiry form</a>
@@ -4439,7 +4442,7 @@ function makeWorld(canvas, opt) {
     gauge.style.transform = `scaleY(${clamp(T / 9).toFixed(3)})`;
     const enq = document.getElementById('enquiry').getBoundingClientRect().top; const light = T > 7.87 && enq > 60; if (light !== lit) { lit = light; bar.classList.toggle('light', light); document.getElementById('gauge').style.color = light ? '#12242d' : ''; } document.getElementById('gauge').style.visibility = T > 9 ? 'hidden' : '';
     if (T < 1.1) { const u = ss(T, 0, .7), b = ss(1 - Math.exp(-(t - started) * 1.7), 0, 1); const A = n ? [92, 74, 82, 150] : [84, 104], B = n ? [50, 130, 50, 66] : [58, 150], O = n ? [140, 50, 140, 50] : [50, 150]; fit(h1, A.map((a, i) => mix(mix(O[i], a, b), B[i], u))); }
-    tags.forEach((e, i) => { const show = T > .93 && T < 1.8; e.style.visibility = show ? 'visible' : 'hidden'; if (show) { world.project(TAGS[i], pt); const x = clamp(pt.x, 10, W - e.offsetWidth - 26); e.style.transform = `translate(${x.toFixed(1)}px,${(pt.y - 34).toFixed(1)}px)`; if (!n && x < W * .46) e.style.visibility = 'hidden'; if (n && pt.y > Hh * .56) e.style.visibility = 'hidden'; } });
+    tags.forEach((e, i) => { const show = T > .93 && T < 1.8; e.style.visibility = show ? 'visible' : 'hidden'; if (show) { world.project(TAGS[i], pt); const x = clamp(pt.x, 10, W - e.offsetWidth - 26); e.style.transform = `translate(${x.toFixed(1)}px,${(pt.y - 34).toFixed(1)}px)`; if (!n && x < W * .46) e.style.visibility = 'hidden'; if (n && pt.y > secs[1].querySelector('.copy').getBoundingClientRect().top - 6) e.style.visibility = 'hidden'; } });
     const fc = world.S.fog.color, k3 = T < 6 ? .42 : .3, tone = [fc.r, fc.g, fc.b].map(v => Math.round(255 * Math.pow(v * k3, 1 / 2.2))).join(' '); if (tone !== S.tone) document.documentElement.style.setProperty('--v', S.tone = tone);
     const v1 = (T > .9 && T < 1.84) || (T > 2.93 && T < 6.84) && !(T > 5.78 && T < 5.94), v2 = T < .9 || (T > 1.9 && T < 2.84), v3 = T >= 7.97 && T < 9.2; veils[0].style.opacity = +v1; veils[1].style.opacity = +v2; veils[2].style.opacity = +v3;
     fades.forEach(([e, a, b, c, d]) => { const o = ss(T, a, b) * (1 - ss(T, c, d)); if (e._o !== o) { e._o = o; e.style.opacity = o; e.style.visibility = o < .01 ? 'hidden' : ''; } });
